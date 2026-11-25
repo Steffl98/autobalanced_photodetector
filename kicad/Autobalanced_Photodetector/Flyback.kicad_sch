@@ -2496,6 +2496,12 @@
 		(uuid "08710710-530d-4979-95a3-c8cf86e18bf5")
 	)
 	(junction
+		(at 60.96 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "160faed3-d048-499e-9d67-33d5214c830f")
+	)
+	(junction
 		(at 171.45 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2965,6 +2971,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 54.61) (xy 71.12 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aef9920-05e4-4207-b68c-a2026a724af1")
+	)
+	(wire
+		(pts
 			(xy 265.43 39.37) (xy 270.51 39.37)
 		)
 		(stroke
@@ -3012,6 +3028,16 @@
 			(type default)
 		)
 		(uuid "1f9da741-773e-4d1b-843d-0a6daa882056")
+	)
+	(wire
+		(pts
+			(xy 60.96 49.53) (xy 60.96 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2056dd39-12ca-4f4f-9118-9be85dae1406")
 	)
 	(wire
 		(pts
@@ -3955,6 +3981,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 41.91) (xy 71.12 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6f56d59-9328-4c07-8f6b-e8a3b9aa77f8")
+	)
+	(wire
+		(pts
 			(xy 142.24 64.77) (xy 142.24 62.23)
 		)
 		(stroke
@@ -4195,7 +4231,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 54.61) (xy 71.12 54.61)
+			(xy 43.18 54.61) (xy 60.96 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5062,7 +5098,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7n"
+		(property "Value" "22n"
 			(at 194.31 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5073,7 +5109,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm"
 			(at 191.4652 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5096,6 +5132,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 190.5 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PHE426DJ5220JR05"
 			(at 190.5 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5587,6 +5634,98 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/a9f5f502-1f1d-4125-a6f0-889092074595"
 					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 60.96 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "432cbde0-cd2f-428f-909e-b901f1f68d16")
+		(property "Reference" "C35"
+			(at 64.77 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 64.77 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 61.9252 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3225X7R1E226M250AB"
+			(at 60.96 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "beb912ae-f0ee-4a62-9223-ed883eb38ba4")
+		)
+		(pin "2"
+			(uuid "f495fa4c-8b5e-4095-8b46-af05e4ec6b78")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/a9f5f502-1f1d-4125-a6f0-889092074595"
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -6194,7 +6333,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "220p"
+		(property "Value" "100p"
 			(at 203.2 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6237,7 +6376,7 @@
 				)
 			)
 		)
-		(property "MPN" "C0G"
+		(property "MPN" "C0805C101J5GACTU"
 			(at 200.66 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -6343,7 +6482,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 64.77 54.61 0)
+		(at 43.18 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6354,7 +6493,7 @@
 		(fields_autoplaced yes)
 		(uuid "5601ebfb-0df1-45e1-a7cb-bf92da7fafb9")
 		(property "Reference" "#PWR01"
-			(at 64.77 60.96 0)
+			(at 43.18 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6365,7 +6504,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 64.77 59.69 0)
+			(at 43.18 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6375,7 +6514,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 54.61 0)
+			(at 43.18 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6386,7 +6525,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 54.61 0)
+			(at 43.18 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6397,7 +6536,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 64.77 54.61 0)
+			(at 43.18 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8944,7 +9083,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 244.8052 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9437,7 +9576,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 244.8052 57.15 0)
 			(hide yes)
 			(show_name no)
