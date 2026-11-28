@@ -1288,6 +1288,574 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "LocalPower:GND"
+			(power local)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Sheet-local power net"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "local power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LocalPower:GNDPWR"
+			(power local)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDPWR"
+				(at 0 -3.302 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Sheet-local power net"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "local power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDPWR_0_1"
+				(polyline
+					(pts
+						(xy -1.016 -1.27) (xy -1.27 -2.032) (xy -1.27 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.762 -2.032) (xy -0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy -0.254 -2.032) (xy -0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.27) (xy 0.254 -2.032) (xy 0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy -1.016 -1.27) (xy -1.016 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy 0.762 -2.032) (xy 0.762 -2.032) (xy 0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDPWR_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LocalPower:VCC"
+			(power local)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Sheet-local power net"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "local power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VCC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VCC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LocalPower:VEE"
+			(power local)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VEE"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Sheet-local power net"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "local power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VEE_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.27) (xy -0.762 1.27) (xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "VEE_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Photodetector_Symbols:Wuerth_750311681"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2532,12 +3100,6 @@
 		(uuid "39d8a71c-406e-49a1-b0e6-3d8b8ddda876")
 	)
 	(junction
-		(at 168.91 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3a78569d-3319-4db5-aa7c-aba29cd99a1a")
-	)
-	(junction
 		(at 265.43 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2580,12 +3142,6 @@
 		(uuid "617cce0d-f414-4654-adf4-ae8bf612fd60")
 	)
 	(junction
-		(at 237.49 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "68a245f0-61e8-43fd-9cf1-3abfde61c9d5")
-	)
-	(junction
 		(at 173.99 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2596,12 +3152,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6d30370f-172c-4d1a-b0d6-1e555bb4c7b2")
-	)
-	(junction
-		(at 237.49 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79202ae2-6f8f-41b7-b83c-885e33fffab7")
 	)
 	(junction
 		(at 118.11 101.6)
@@ -2662,12 +3212,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8b5ba59-d420-4863-822b-c121637e422b")
-	)
-	(junction
-		(at 229.87 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b5dcb1e4-9057-4c27-8bad-4906a04a7e0e")
 	)
 	(junction
 		(at 243.84 46.99)
@@ -2772,18 +3316,6 @@
 		(uuid "eb07e842-3869-43ff-9a70-3ed62ca4f8b0")
 	)
 	(junction
-		(at 168.91 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed26715f-ba32-4a11-a05d-5d4a3d4afe49")
-	)
-	(junction
-		(at 229.87 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f0b149f9-b117-4324-8dc8-db3ae7ba3604")
-	)
-	(junction
 		(at 243.84 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2808,6 +3340,24 @@
 	(no_connect
 		(at 125.73 109.22)
 		(uuid "ccfd27a1-510c-4e05-a7c1-084ea654db7d")
+	)
+	(bus_entry
+		(at 33.02 21.59)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69510740-65ed-4621-b692-825e58b3e121")
+	)
+	(bus_entry
+		(at 33.02 25.4)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0bdf75c-c0ac-4f17-988c-cb8c1fe84add")
 	)
 	(wire
 		(pts
@@ -3071,13 +3621,13 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 46.99) (xy 229.87 46.99)
+			(xy 237.49 39.37) (xy 243.84 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2ae5d1d3-0961-4ee6-b121-1a01a70162db")
+		(uuid "2500999d-c6ec-4fff-9438-76e46590129e")
 	)
 	(wire
 		(pts
@@ -3311,26 +3861,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 49.53) (xy 229.87 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "497d68a7-f2e7-4778-9b51-18643da781e4")
-	)
-	(wire
-		(pts
-			(xy 236.22 39.37) (xy 237.49 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a0b976a-bbf2-4a2f-a4cd-3a13449859fe")
-	)
-	(wire
-		(pts
 			(xy 219.71 132.08) (xy 250.19 132.08)
 		)
 		(stroke
@@ -3461,13 +3991,13 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 39.37) (xy 243.84 39.37)
+			(xy 35.56 24.13) (xy 43.18 24.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "611aabec-2ec0-478c-88af-e4914af4080c")
+		(uuid "64297129-618b-400f-b7ef-c195d8977a97")
 	)
 	(wire
 		(pts
@@ -3701,6 +4231,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 27.94) (xy 43.18 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "919658a6-48d5-4476-b771-9c90ba6e7bcf")
+	)
+	(wire
+		(pts
 			(xy 115.57 101.6) (xy 118.11 101.6)
 		)
 		(stroke
@@ -3728,6 +4268,16 @@
 			(type default)
 		)
 		(uuid "94966516-d577-4202-a004-3e7a36bc6b46")
+	)
+	(bus
+		(pts
+			(xy 33.02 20.32) (xy 33.02 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95b896f9-7a5d-47ec-aae5-158d4522e378")
 	)
 	(wire
 		(pts
@@ -3909,6 +4459,16 @@
 		)
 		(uuid "b187915a-9469-47ad-9179-d6c49db9c616")
 	)
+	(bus
+		(pts
+			(xy 25.4 20.32) (xy 33.02 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4405b5b-657a-44d1-9e26-cb17aa80dcf7")
+	)
 	(wire
 		(pts
 			(xy 186.69 101.6) (xy 195.58 101.6)
@@ -3958,16 +4518,6 @@
 			(type default)
 		)
 		(uuid "c42c35ad-9e61-44fc-bac0-22de9fe98dde")
-	)
-	(wire
-		(pts
-			(xy 165.1 129.54) (xy 168.91 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c59dc9af-6d4e-4896-8a40-db648b354f9e")
 	)
 	(wire
 		(pts
@@ -4061,16 +4611,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 57.15) (xy 237.49 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d36f8832-b169-4cf3-8519-8df057b8188b")
-	)
-	(wire
-		(pts
 			(xy 149.86 62.23) (xy 149.86 72.39)
 		)
 		(stroke
@@ -4148,16 +4688,6 @@
 			(type default)
 		)
 		(uuid "dedc27eb-31db-496a-af01-878b349af59c")
-	)
-	(wire
-		(pts
-			(xy 165.1 132.08) (xy 168.91 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0e633f0-1dee-41f6-a8a2-4a6a3362a6fd")
 	)
 	(wire
 		(pts
@@ -4299,6 +4829,66 @@
 		)
 		(uuid "ff28069d-b577-44a0-abf7-e2ddb5b9e708")
 	)
+	(label "HV_RAW_POS"
+		(at 270.51 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0caa9799-6f26-456d-b39a-fec7fae97224")
+	)
+	(label "HV_RAW_POS"
+		(at 259.08 39.37 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3bcd7b20-d5f7-47ab-bdcf-da1c3dfe069e")
+	)
+	(label "PWRGND"
+		(at 43.18 27.94 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "455cc1da-af1c-42fc-b239-1d4d8a555284")
+	)
+	(label "VFLY_12V"
+		(at 43.18 24.13 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "80b264f7-704c-46f1-b674-75784f646551")
+	)
+	(label "HV_RAW_NEG"
+		(at 256.54 158.75 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "aa730d79-4e75-4e85-a7fc-42c3b846fe6c")
+	)
+	(label "HV_RAW_NEG"
+		(at 270.51 57.15 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ecebdbc3-a6dc-4bad-a2b7-e83388c39c88")
+	)
 	(global_label "FLY_DR"
 		(shape passive)
 		(at 219.71 60.96 0)
@@ -4311,28 +4901,6 @@
 		(uuid "0d702845-c8e5-49cf-b8d7-58b0f5c0dc8d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 219.71 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "FLY_POS"
-		(shape passive)
-		(at 256.54 153.67 90)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "16720b16-49cb-4890-b3cf-fe1b8a6caf48")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.54 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4431,28 +4999,6 @@
 			)
 		)
 	)
-	(global_label "FLY_POS"
-		(shape passive)
-		(at 259.08 39.37 90)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "3bcd7b20-d5f7-47ab-bdcf-da1c3dfe069e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 259.08 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "FLY_SRC"
 		(shape passive)
 		(at 219.71 78.74 0)
@@ -4472,51 +5018,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-	)
-	(global_label "FLY_NEG"
-		(shape passive)
-		(at 259.08 57.15 270)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "461694ba-eb13-4faa-9112-1e563684da0a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 259.08 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "FLY_GND"
-		(shape passive)
-		(at 256.54 156.21 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "5877031e-6d78-4c2d-b57a-f9b5ffb082ad")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.54 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -4542,28 +5043,6 @@
 			)
 		)
 	)
-	(global_label "FLY_GND"
-		(shape passive)
-		(at 278.13 48.26 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "98d5034b-dad1-4b7d-a399-20f8afc5bac8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 278.13 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "FLY_G"
 		(shape passive)
 		(at 185.42 76.2 0)
@@ -4576,28 +5055,6 @@
 		(uuid "a811584b-2163-44c2-b29b-baa6848a0b94")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 185.42 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "FLY_NEG"
-		(shape passive)
-		(at 256.54 158.75 270)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "aa730d79-4e75-4e85-a7fc-42c3b846fe6c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.54 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4652,29 +5109,38 @@
 			)
 		)
 	)
-	(global_label "VFLY_12V"
-		(shape input)
-		(at 118.11 109.22 180)
-		(fields_autoplaced yes)
+	(hierarchical_label "HV_RAW_POS"
+		(shape output)
+		(at 256.54 153.67 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "16720b16-49cb-4890-b3cf-fe1b8a6caf48")
+	)
+	(hierarchical_label "HV_RAW_NEG"
+		(shape output)
+		(at 259.08 57.15 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "461694ba-eb13-4faa-9112-1e563684da0a")
+	)
+	(hierarchical_label "{PWR_FLY}"
+		(shape bidirectional)
+		(at 25.4 20.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "ee173c61-bdbd-44cb-8ba9-11d1c645f821")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.3557 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "d77d2903-2959-4302-8ea4-e3afc0e8b762")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -4837,86 +5303,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 270.51 39.37 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0caa9799-6f26-456d-b39a-fec7fae97224")
-		(property "Reference" "#PWR077"
-			(at 266.7 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "HV_RAW_POS"
-			(at 274.32 39.3699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 270.51 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"HV_RAW_POS\""
-			(at 270.51 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4dc7c14a-50be-4736-add6-8c4589c11ba4")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/a9f5f502-1f1d-4125-a6f0-889092074595"
-					(reference "#PWR077")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
+		(lib_id "LocalPower:GNDPWR")
 		(at 96.52 116.84 270)
 		(unit 1)
 		(body_style 1)
@@ -4938,7 +5325,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "PWRGND"
 			(at 92.71 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5334,6 +5721,80 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/a9f5f502-1f1d-4125-a6f0-889092074595"
 					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LocalPower:GNDPWR")
+		(at 256.54 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3336fca9-5b98-439e-afa4-4b536c7326f7")
+		(property "Reference" "#PWR9532"
+			(at 256.54 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWRGND"
+			(at 256.54 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db2e3c2f-fb4e-4b87-9269-57ea66535a7d")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/a9f5f502-1f1d-4125-a6f0-889092074595"
+					(reference "#PWR9532")
 					(unit 1)
 				)
 			)
@@ -6403,7 +6864,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "LocalPower:GNDPWR")
 		(at 142.24 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -6425,7 +6886,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "PWRGND"
 			(at 142.24 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6481,7 +6942,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "LocalPower:GNDPWR")
 		(at 43.18 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -6503,7 +6964,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "PWRGND"
 			(at 43.18 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6633,6 +7094,81 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/a9f5f502-1f1d-4125-a6f0-889092074595"
 					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LocalPower:VCC")
+		(at 118.11 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57ef3bdd-fa31-4f5f-8fe2-f2ba0f4196df")
+		(property "Reference" "#PWR9534"
+			(at 118.11 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VFLY_12V"
+			(at 118.11 104.775 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 118.11 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53682bf9-4562-40c3-ac43-7abd33ef5e2f")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/a9f5f502-1f1d-4125-a6f0-889092074595"
+					(reference "#PWR9534")
 					(unit 1)
 				)
 			)
@@ -6879,7 +7415,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "LocalPower:GNDPWR")
 		(at 278.13 49.53 0)
 		(unit 1)
 		(body_style 1)
@@ -6901,7 +7437,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "PWRGND"
 			(at 278.13 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7149,7 +7685,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "LocalPower:GNDPWR")
 		(at 200.66 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -7171,7 +7707,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "PWRGND"
 			(at 200.66 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7475,7 +8011,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "LocalPower:GNDPWR")
 		(at 209.55 137.16 0)
 		(unit 1)
 		(body_style 1)
@@ -7497,7 +8033,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "PWRGND"
 			(at 209.55 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7906,7 +8442,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "LocalPower:GNDPWR")
 		(at 106.68 101.6 0)
 		(unit 1)
 		(body_style 1)
@@ -7928,7 +8464,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "PWRGND"
 			(at 106.68 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9132,7 +9668,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
+		(lib_id "LocalPower:VCC")
 		(at 71.12 41.91 0)
 		(unit 1)
 		(body_style 1)
@@ -9465,7 +10001,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "LocalPower:GNDPWR")
 		(at 88.9 106.68 0)
 		(unit 1)
 		(body_style 1)
@@ -9487,7 +10023,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "PWRGND"
 			(at 88.9 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9619,85 +10155,6 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/a9f5f502-1f1d-4125-a6f0-889092074595"
 					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 270.51 57.15 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ecebdbc3-a6dc-4bad-a2b7-e83388c39c88")
-		(property "Reference" "#PWR076"
-			(at 266.7 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "HV_RAW_NEG"
-			(at 274.32 57.1499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 270.51 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"HV_RAW_NEG\""
-			(at 270.51 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c59ba860-6b4d-493c-a814-5d60361ca8ca")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/a9f5f502-1f1d-4125-a6f0-889092074595"
-					(reference "#PWR076")
 					(unit 1)
 				)
 			)
