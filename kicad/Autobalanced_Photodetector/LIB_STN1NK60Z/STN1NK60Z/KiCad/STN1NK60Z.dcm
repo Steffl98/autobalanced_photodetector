@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP STN1NK60Z
+D N-channel 600 V, 13  typ., 0.3 A Zener-protected SuperMESH Power MOSFETs in SOT-223 and TO-92 packages
+K
+F https://www.st.com/resource/en/datasheet/stn1nk60z.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,126 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "STN1NK60Z"
+   (description "N-channel 600 V, 13  typ., 0.3 A Zener-protected SuperMESH Power MOSFETs in SOT-223 and TO-92 packages")
+   (family "ANA")
+   (package "SOT230P700X190-4N")
+   (attribute "Datasheet Link" "https://www.st.com/resource/en/datasheet/stn1nk60z.pdf")
+   (attribute "Geometry.Height" "1.9mm")
+   (attribute "Manufacturer_Name" "STMicroelectronics")
+   (attribute "Manufacturer_Part_Number" "STN1NK60Z")
+   (attribute "Mouser Part Number" "511-STN1NK60Z")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STN1NK60Z/?qs=%252BX2uje6VeKUJVH4dy5ybXw%3D%3D")
+   (attribute "Arrow Part Number" "STN1NK60Z")
+   (attribute "Arrow Price/Stock" "https://www.arrow.com/en/products/stn1nk60z/stmicroelectronics")
+   (gate
+    (symbol "STN1NK60Z")
+    (pin "G" 1 PS)
+    (pin "D_1" 2 PS)
+    (pin "S" 3 PS)
+    (pin "D_2" 4 PS)
+   )
+  )
+  (symbol "STN1NK60Z"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 800 100) (pt 800 -300) (pt 200 -300) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1000 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "SOT230P700X190-4N"
+   (units MM)
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed true)
+      (pt -4.275 3.6)
+      (pt 4.275 3.6)
+      (pt 4.275 -3.6)
+      (pt -4.275 -3.6)
+      (pt -4.275 3.6))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -1.75 3.25)
+      (pt 1.75 3.25)
+      (pt 1.75 -3.25)
+      (pt -1.75 -3.25)
+      (pt -1.75 3.25))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -1.75 0.95)
+      (pt 0.55 3.25))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -0.825 3.25)
+      (pt 0.825 3.25)
+      (pt 0.825 -3.25)
+      (pt -0.825 -3.25)
+      (pt -0.825 3.25))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -4.025 3.125)
+      (pt -1.175 3.125))))
+   (leg 1 (pt -2.6 2.3) (padstack 0))
+   (leg 2 (pt -2.6 0) (padstack 0))
+   (leg 3 (pt -2.6 -2.3) (padstack 0))
+   (leg 4 (pt 2.6 0) (padstack 4))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 0.95 2.85 0 0 0))
+   )
+   (padstack 4
+    (plated false)
+    (pad (layer TCOP) (rectf 2.85 3.25 0 0 90))
+   )
+   (model "STN1NK60Z.stp"
+    (euler 90 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

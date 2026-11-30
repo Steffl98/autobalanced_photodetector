@@ -1,0 +1,18 @@
+.STN1NK60Z :1 ;N-channel 600 V, 13  typ., 0.3 A Zener-protected SuperMESH Power MOSFETs in SOT-223 and TO-92 packages
+SOT230P700X190-4N
+*STM IC
+*NGS
+*PLB 1="G" 2="D_1" 3="S" 4="D_2"
+*MXP 4
+*DFN STN1NK60Z
+~!Manufacturer_Name (STMicroelectronics)
+~!Manufacturer_Part_Number (STN1NK60Z)
+~!Mouser Part Number (511-STN1NK60Z)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STN1NK60Z/?qs=%252BX2uje6VeKUJVH4dy5ybXw%3D%3D)
+~!Arrow Part Number (STN1NK60Z)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/stn1nk60z/stmicroelectronics)
+~!Link Datasheet (https://www.st.com/resource/en/datasheet/stn1nk60z.pdf)
+~!Height (1.9mm)
+~!3D_Model (STN1NK60Z)
+STN1NK60Z
+1.1!U 2.1!U 3.1!U 4.1!U 

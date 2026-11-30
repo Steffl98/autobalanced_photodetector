@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'STN1NK60Z'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "STMicroelectronics", "STN1NK60Z" (!) = "", "SOT230P700X190-4N", "SOT223 (3-Pin)", "511-STN1NK60Z", "https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STN1NK60Z/?qs=%252BX2uje6VeKUJVH4dy5ybXw%3D%3D", "STN1NK60Z", "https://www.arrow.com/en/products/stn1nk60z/stmicroelectronics", "N-channel 600 V, 13  typ., 0.3 A Zener-protected SuperMESH Power MOSFETs in SOT-223 and TO-92 packages", "https://www.st.com/resource/en/datasheet/stn1nk60z.pdf", "1.9 mm"
+END_PART
+
+END.
