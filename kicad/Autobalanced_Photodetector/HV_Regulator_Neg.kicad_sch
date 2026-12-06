@@ -4060,7 +4060,7 @@
 	)
 	(symbol
 		(lib_id "LocalPower:VEE")
-		(at 87.63 44.45 180)
+		(at 87.63 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4081,7 +4081,7 @@
 			)
 		)
 		(property "Value" "VEE_12V"
-			(at 87.63 48.895 0)
+			(at 87.63 40.005 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -37,3 +37,41 @@
     (condition "A.Type == 'Pad'"))
 
 #----------------------------------------------------------------------------------------------------
+
+# Layout screening thresholds only; not an insulation or touch-safety approval.
+# FLY_DR: RCD estimate ~75 V including clamp rise; use 100 V as a
+# provisional layout envelope until the actual turn-off peak is verified.
+# Keep this before the secondary HV rules so they win on mixed pairs.
+(rule "Flyback primary switch clearance"
+    (constraint clearance (min 0.6mm))
+    (condition "A.NetName != B.NetName && (A.NetName == 'FLY_DR' || B.NetName == 'FLY_DR')"))
+
+(rule "HV mixed-voltage clearance"
+    (constraint clearance (min 2mm))
+    (condition "A.NetName != B.NetName && (A.NetName == '*/HV_RAW_*' || B.NetName == '*/HV_RAW_*' || A.NetName == '*/HV_BIAS_*' || B.NetName == '*/HV_BIAS_*' || A.NetName == 'Net-(D6-A)' || B.NetName == 'Net-(D6-A)' || A.NetName == 'Net-(D7-K)' || B.NetName == 'Net-(D7-K)' || A.NetName == 'Net-(Q1-D)' || B.NetName == 'Net-(Q1-D)' || A.NetName == 'Net-(Q4-D)' || B.NetName == 'Net-(Q4-D)')"))
+
+# Local T1 secondary escape only; not primary-to-secondary or rectifier spacing.
+(rule "T1 secondary escape clearance"
+    (layer "F.Cu")
+    (constraint clearance (min 1.25mm))
+    (condition "A.intersectsFrontCourtyard('T1') && B.intersectsFrontCourtyard('T1') && (((A.NetName == 'Net-(D6-A)' || A.NetName == 'Net-(D7-K)') && (B.NetName == '/Auxiliary_PSU/PWRGND' || (B.Type == 'Pad' && B.Reference == 'T1' && B.NetName == ''))) || ((B.NetName == 'Net-(D6-A)' || B.NetName == 'Net-(D7-K)') && (A.NetName == '/Auxiliary_PSU/PWRGND' || (A.Type == 'Pad' && A.Reference == 'T1' && A.NetName == ''))))"))
+
+# Same branch across the populated 10-ohm series resistors R1 and R23 only.
+(rule "Post-regulator series resistor clearance"
+    (constraint clearance (min 0.6mm))
+    (condition "((A.NetName == '/Flyback/HV_RAW_POS' && B.NetName == 'Net-(Q1-D)') || (B.NetName == '/Flyback/HV_RAW_POS' && A.NetName == 'Net-(Q1-D)') || (A.NetName == '/Flyback/HV_RAW_NEG' && B.NetName == 'Net-(Q4-D)') || (B.NetName == '/Flyback/HV_RAW_NEG' && A.NetName == 'Net-(Q4-D)'))"))
+
+# Local drain-tab escape against Q1's gate and source pads only.
+(rule "Q1 drain tab escape clearance"
+    (layer "F.Cu")
+    (constraint clearance (min 1.4mm))
+    (condition "((A.NetName == 'Net-(Q1-D)' && B.Type == 'Pad' && B.Reference == 'Q1' && (B.NetName == 'Net-(D1-K)' || B.NetName == '/Photodetector/HV_BIAS_POS')) || (B.NetName == 'Net-(Q1-D)' && A.Type == 'Pad' && A.Reference == 'Q1' && (A.NetName == 'Net-(D1-K)' || A.NetName == '/Photodetector/HV_BIAS_POS')))"))
+
+(rule "HV raw and bias surface spacing"
+    (layer outer)
+    (constraint creepage (min 3.2mm))
+    (condition "A.NetName != B.NetName && (A.NetName == '*/HV_RAW_*' || B.NetName == '*/HV_RAW_*' || A.NetName == '*/HV_BIAS_*' || B.NetName == '*/HV_BIAS_*')"))
+
+(rule "HV opposite polarity"
+    (constraint clearance (min 4mm))
+    (condition "((A.NetName == '*/HV_RAW_POS' || A.NetName == '*/HV_BIAS_POS' || A.NetName == 'Net-(D6-A)' || A.NetName == 'Net-(Q1-D)') && (B.NetName == '*/HV_RAW_NEG' || B.NetName == '*/HV_BIAS_NEG' || B.NetName == 'Net-(D7-K)' || B.NetName == 'Net-(Q4-D)')) || ((B.NetName == '*/HV_RAW_POS' || B.NetName == '*/HV_BIAS_POS' || B.NetName == 'Net-(D6-A)' || B.NetName == 'Net-(Q1-D)') && (A.NetName == '*/HV_RAW_NEG' || A.NetName == '*/HV_BIAS_NEG' || A.NetName == 'Net-(D7-K)' || A.NetName == 'Net-(Q4-D)'))"))
