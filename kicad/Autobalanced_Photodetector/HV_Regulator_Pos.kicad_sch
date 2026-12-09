@@ -5549,7 +5549,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L29.0mm_W12.2mm_P27.50mm_MKT"
+		(property "Footprint" "Autobalanced_Photodetector:C_Rect_L29.0mm_W12.2mm_P27.50mm_MKT_Clipped_3"
 			(at 163.5252 93.98 0)
 			(hide yes)
 			(show_name no)

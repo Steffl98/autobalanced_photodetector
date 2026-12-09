@@ -3072,7 +3072,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Autobalanced_Photodetector:SOIC-8_3.9x4.9mm_P1.27mm_Clipped_2"
 			(at 43.18 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -3403,7 +3403,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Autobalanced_Photodetector:SOIC-8_3.9x4.9mm_P1.27mm_Clipped_2"
 			(at 204.47 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4234,7 +4234,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical"
+		(property "Footprint" "Autobalanced_Photodetector:Potentiometer_Bourns_PTV09A-1_Single_Vertical_Clipped"
 			(at 72.39 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4317,7 +4317,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+		(property "Footprint" "Autobalanced_Photodetector:SW_Slide_SPDT_Straight_CK_OS102011MS2Q_Clipped"
 			(at 181.61 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5049,7 +5049,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Autobalanced_Photodetector:SOIC-8_3.9x4.9mm_P1.27mm_Clipped_2"
 			(at 213.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -6258,7 +6258,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+		(property "Footprint" "Autobalanced_Photodetector:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal_Clipped"
 			(at 88.9 85.09 0)
 			(hide yes)
 			(show_name no)

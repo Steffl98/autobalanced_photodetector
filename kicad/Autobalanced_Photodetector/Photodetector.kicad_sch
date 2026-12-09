@@ -4553,6 +4553,12 @@
 		(uuid "3d14c3ce-e532-4aa0-8cb1-091ee8dc17a7")
 	)
 	(junction
+		(at 158.75 222.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40b133b4-ba07-4142-bbac-e9b107db1119")
+	)
+	(junction
 		(at 124.46 186.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4649,6 +4655,12 @@
 		(uuid "7d3b2ca0-eb93-4715-bf55-3d0a0292de39")
 	)
 	(junction
+		(at 151.13 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f37b137-b238-412b-9a1d-24fe57aabc96")
+	)
+	(junction
 		(at 234.95 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4665,12 +4677,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "881183e3-5805-4215-9d63-809c4cff5e62")
-	)
-	(junction
-		(at 149.86 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "89565c41-66f0-4330-9e83-8e9ba4a19de3")
 	)
 	(junction
 		(at 50.8 50.8)
@@ -4769,12 +4775,6 @@
 		(uuid "cfa6837c-c033-4d48-9a4c-03e92e23482f")
 	)
 	(junction
-		(at 157.48 222.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d998b83e-4e01-40dd-8fa4-a61fe5acf11c")
-	)
-	(junction
 		(at 167.64 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4829,15 +4829,6 @@
 	(no_connect
 		(at 265.43 64.77)
 		(uuid "f8706661-373e-412f-acac-3a6fda17dd4d")
-	)
-	(bus_entry
-		(at 175.26 16.51)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ad3e8c0-46d2-4697-994d-8c3e3561b987")
 	)
 	(bus_entry
 		(at 33.02 19.05)
@@ -4895,7 +4886,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 172.72) (xy 149.86 172.72)
+			(xy 143.51 172.72) (xy 151.13 172.72)
 		)
 		(stroke
 			(width 0)
@@ -5182,16 +5173,6 @@
 			(type default)
 		)
 		(uuid "2f05b6ea-0f4a-470c-879b-f6b407d43dce")
-	)
-	(wire
-		(pts
-			(xy 157.48 172.72) (xy 149.86 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30957f1f-d573-4024-aaf6-19e6c5f639de")
 	)
 	(wire
 		(pts
@@ -5515,7 +5496,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 222.25) (xy 152.4 222.25)
+			(xy 152.4 222.25) (xy 158.75 222.25)
 		)
 		(stroke
 			(width 0)
@@ -6195,16 +6176,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 222.25) (xy 163.83 222.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5e62ad5-9539-4827-835a-028e7a9995f9")
-	)
-	(wire
-		(pts
 			(xy 59.69 161.29) (xy 59.69 163.83)
 		)
 		(stroke
@@ -6242,6 +6213,16 @@
 			(type default)
 		)
 		(uuid "c82e6409-0f88-42c1-b115-b0e15d1a10ea")
+	)
+	(wire
+		(pts
+			(xy 158.75 222.25) (xy 163.83 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbf391ab-755b-489a-a55a-9b8fdd82933f")
 	)
 	(wire
 		(pts
@@ -6322,16 +6303,6 @@
 			(type default)
 		)
 		(uuid "d769b3a0-b262-4139-8fb4-92de1f24a261")
-	)
-	(wire
-		(pts
-			(xy 177.8 19.05) (xy 185.42 19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d954a852-fe6b-436a-9426-93f1b8dce407")
 	)
 	(wire
 		(pts
@@ -6635,6 +6606,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 172.72) (xy 157.48 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb34bdff-38bd-488b-91de-e9f873685ad8")
+	)
+	(wire
+		(pts
 			(xy 262.89 34.29) (xy 262.89 39.37)
 		)
 		(stroke
@@ -6801,7 +6782,7 @@
 				)
 			)
 		)
-		(property "Value" "VFLY_12V"
+		(property "Value" "VCC_12V"
 			(at 19.05 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6887,7 +6868,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_1206_3216Metric_Clipped_4"
 			(at 162.8648 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -7181,84 +7162,6 @@
 		)
 	)
 	(symbol
-		(lib_id "LocalPower:GND")
-		(at 157.48 222.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "151e7b7d-584a-4511-8852-975c7e63a1dc")
-		(property "Reference" "#PWR09816"
-			(at 157.48 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AGND"
-			(at 157.48 227.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 157.48 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0fc31327-627b-40aa-b720-ca8ab28fa545")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "#PWR09816")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "LocalPower:VEE")
 		(at 139.7 212.09 180)
 		(unit 1)
@@ -7367,7 +7270,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Autobalanced_Photodetector:D_SMA_Clipped"
 			(at 52.07 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -7532,7 +7435,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TMUX6136:SOP65P640X120-16N"
+		(property "Footprint" "Autobalanced_Photodetector:SOP65P640X120-16N_Clipped"
 			(at 308.61 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7739,7 +7642,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Autobalanced_Photodetector:R_0603_1608Metric_Clipped"
 			(at 246.38 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -7995,7 +7898,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_0603_1608Metric_Clipped_2"
 			(at 226.3648 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8749,7 +8652,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPA4192:SOP65P640X120-14N"
+		(property "Footprint" "Autobalanced_Photodetector:SOP65P640X120-14N_Clipped"
 			(at 198.12 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8951,7 +8854,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPA4192:SOP65P640X120-14N"
+		(property "Footprint" "Autobalanced_Photodetector:SOP65P640X120-14N_Clipped"
 			(at 252.73 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9154,7 +9057,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TMUX6136:SOP65P640X120-16N"
+		(property "Footprint" "Autobalanced_Photodetector:SOP65P640X120-16N_Clipped"
 			(at 278.13 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9362,7 +9265,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TMUX6136:SOP65P640X120-16N"
+		(property "Footprint" "Autobalanced_Photodetector:SOP65P640X120-16N_Clipped"
 			(at 252.73 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9804,7 +9707,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPA4192:SOP65P640X120-14N"
+		(property "Footprint" "Autobalanced_Photodetector:SOP65P640X120-14N_Clipped"
 			(at 370.84 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10007,7 +9910,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_0603_1608Metric_Clipped_3"
 			(at 158.4452 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -10100,7 +10003,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Autobalanced_Photodetector:D_SMA_Clipped"
 			(at 48.26 220.98 90)
 			(hide yes)
 			(show_name no)
@@ -10192,7 +10095,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_0603_1608Metric_Clipped_2"
 			(at 151.4348 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -10446,7 +10349,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_1206_3216Metric_Clipped_3"
 			(at 99.06 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -10572,85 +10475,6 @@
 		)
 	)
 	(symbol
-		(lib_id "LocalPower:GND")
-		(at 99.06 267.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5998b3aa-2ea3-48f5-9977-f20eda550330")
-		(property "Reference" "#PWR9803"
-			(at 99.06 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AGND"
-			(at 101.6 270.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 99.06 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "006acf57-aec5-4099-be38-719662106221")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "#PWR9803")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "LocalPower:VEE")
 		(at 114.3 21.59 270)
 		(unit 1)
@@ -10720,84 +10544,6 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
 					(reference "#PWR9528")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LocalPower:GND")
-		(at 149.86 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f99bec7-bb48-41de-ba43-cc996ebdc987")
-		(property "Reference" "#PWR09828"
-			(at 149.86 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AGND"
-			(at 149.86 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 149.86 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 149.86 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d6a07932-09cf-40c7-b0f8-6c0ca8ea1dd7")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "#PWR09828")
 					(unit 1)
 				)
 			)
@@ -11069,7 +10815,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Photodiode_Mounts:TO18_3_Harwin_Radiall_F711400000"
+		(property "Footprint" "Autobalanced_Photodetector:TO18_3_Harwin_Radiall_F711400000_Clipped"
 			(at 78.74 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -11166,85 +10912,6 @@
 		)
 	)
 	(symbol
-		(lib_id "LocalPower:GND")
-		(at 99.06 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6ff6c3c0-8129-4716-8f19-b362df7d602c")
-		(property "Reference" "#PWR9800"
-			(at 99.06 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AGND"
-			(at 101.6 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 99.06 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "43747b7f-bbe5-42af-9575-f7ac2953518b")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "#PWR9800")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Photodetector_Symbols:D_Photo_TO18_CASE")
 		(at 78.74 237.49 270)
 		(unit 1)
@@ -11277,7 +10944,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Photodiode_Mounts:TO18_3_Harwin_Radiall_F711400000"
+		(property "Footprint" "Autobalanced_Photodetector:TO18_3_Harwin_Radiall_F711400000_Clipped"
 			(at 78.74 237.49 90)
 			(hide yes)
 			(show_name no)
@@ -11485,7 +11152,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_1206_3216Metric_Clipped_3"
 			(at 263.8552 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -11539,85 +11206,6 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
 					(reference "C121")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LocalPower:GND")
-		(at 129.54 196.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7e9b5018-8b73-4a6b-9365-b0386c4bbd0a")
-		(property "Reference" "#PWR9804"
-			(at 129.54 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AGND"
-			(at 132.08 199.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b28df92c-94fe-46ad-baec-fdba09039278")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "#PWR9804")
 					(unit 1)
 				)
 			)
@@ -11733,7 +11321,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Autobalanced_Photodetector:R_0603_1608Metric_Clipped_2"
 			(at 198.12 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -11814,7 +11402,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPA4192:SOP65P640X120-14N"
+		(property "Footprint" "Autobalanced_Photodetector:SOP65P640X120-14N_Clipped"
 			(at 142.24 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -11985,6 +11573,164 @@
 		)
 	)
 	(symbol
+		(lib_id "LocalPower:GND")
+		(at 129.54 196.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89e046ef-2fd0-4292-b6ed-09b03d07f7cc")
+		(property "Reference" "#PWR09905"
+			(at 129.54 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AGND"
+			(at 132.08 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84ba02a6-9a97-4507-a3fd-3b546d115433")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "#PWR09905")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LocalPower:GND")
+		(at 158.75 222.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c801711-1513-41d9-a094-8ad53cd01dca")
+		(property "Reference" "#PWR09906"
+			(at 158.75 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AGND"
+			(at 161.29 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 158.75 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b30a2ac0-f130-42fc-8da5-44aa544be3fe")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "#PWR09906")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "OPA659:OPA659IDBVT")
 		(at 142.24 189.23 0)
 		(unit 1)
@@ -12017,7 +11763,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPA659_DBV:DBV5"
+		(property "Footprint" "Autobalanced_Photodetector:DBV5_Minimal_Clipped"
 			(at 142.24 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -12183,40 +11929,42 @@
 		)
 	)
 	(symbol
-		(lib_id "LocalPower:VCC")
-		(at 185.42 19.05 270)
+		(lib_id "LocalPower:GND")
+		(at 99.06 267.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
+		(in_bom yes)
+		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "97d645fa-1c61-4370-83f1-1c26d6db7c86")
-		(property "Reference" "#PWR9530"
-			(at 185.42 19.05 90)
+		(fields_autoplaced yes)
+		(uuid "90c07ba4-bedf-48a9-8f82-cb9c088339d8")
+		(property "Reference" "#PWR09907"
+			(at 99.06 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "VFLY_12V"
-			(at 189.23 19.05 90)
+		(property "Value" "AGND"
+			(at 101.6 270.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 19.05 90)
+			(at 99.06 267.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12226,7 +11974,8 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 19.05 90)
+			(at 99.06 267.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12235,8 +11984,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 185.42 19.05 90)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 267.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12246,12 +11996,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c279029-f8a4-41ac-97f7-f423a10d9e14")
+			(uuid "857fc4bb-e48a-4d6a-8ed6-17be69ec721e")
 		)
 		(instances
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "#PWR9530")
+					(reference "#PWR09907")
 					(unit 1)
 				)
 			)
@@ -12372,7 +12122,7 @@
 				)
 			)
 		)
-		(property "Value" "VFLY_12V"
+		(property "Value" "VCC_12V"
 			(at 17.78 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12420,6 +12170,85 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
 					(reference "#PWR9810")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LocalPower:GND")
+		(at 151.13 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9c28f555-0cdc-4b46-aeac-ad8b0bd9d588")
+		(property "Reference" "#PWR09909"
+			(at 151.13 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AGND"
+			(at 153.67 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 151.13 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "077bb902-637b-45af-90d2-01eaad6af90b")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "#PWR09909")
 					(unit 1)
 				)
 			)
@@ -12613,7 +12442,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPA4192:SOP65P640X120-14N"
+		(property "Footprint" "Autobalanced_Photodetector:SOP65P640X120-14N_Clipped"
 			(at 234.95 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -13019,7 +12848,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_0402_1005Metric_Clipped_2"
 			(at 148.59 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -13175,7 +13004,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_1206_3216Metric_Clipped_3"
 			(at 144.4752 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -13340,7 +13169,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Autobalanced_Photodetector:R_0603_1608Metric_Clipped_2"
 			(at 341.63 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -14093,7 +13922,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Coto:90121210"
+		(property "Footprint" "Autobalanced_Photodetector:90121210_Clipped_3"
 			(at 78.74 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -14240,7 +14069,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Autobalanced_Photodetector:R_0603_1608Metric_Clipped_2"
 			(at 222.25 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -14475,7 +14304,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Autobalanced_Photodetector:R_0402_1005Metric_Clipped"
 			(at 148.59 143.51 90)
 			(hide yes)
 			(show_name no)
@@ -14678,6 +14507,85 @@
 		)
 	)
 	(symbol
+		(lib_id "LocalPower:GND")
+		(at 99.06 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed140a8e-80c0-4028-8994-9369b72efc64")
+		(property "Reference" "#PWR09908"
+			(at 99.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AGND"
+			(at 101.6 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51c0b1cb-e583-4a51-a519-0d61024d8a78")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "#PWR09908")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Coto:9012-12-10")
 		(at 78.74 214.63 0)
 		(unit 1)
@@ -14710,7 +14618,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Coto:90121210"
+		(property "Footprint" "Autobalanced_Photodetector:90121210_2_Clipped"
 			(at 78.74 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -14935,7 +14843,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_1206_3216Metric_Clipped_3"
 			(at 99.06 125.73 0)
 			(hide yes)
 			(show_name no)

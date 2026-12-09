@@ -9765,7 +9765,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Keystone_5000-5004_Miniature_NoSilk"
 			(at 227.33 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10897,7 +10897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 191.77 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10975,7 +10975,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 209.55 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -11145,7 +11145,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 227.33 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -12285,7 +12285,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 191.77 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12534,7 +12534,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Keystone_5000-5004_Miniature_NoSilk"
 			(at 245.11 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -14490,7 +14490,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Keystone_5000-5004_Miniature_NoSilk"
 			(at 173.99 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -15392,7 +15392,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Keystone_5000-5004_Miniature_NoSilk"
 			(at 191.77 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -16278,7 +16278,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Keystone_5000-5004_Miniature_NoSilk"
 			(at 262.89 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -16378,7 +16378,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 209.55 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -16549,7 +16549,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 173.99 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -17213,7 +17213,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 227.33 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -17291,7 +17291,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 209.55 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -18359,7 +18359,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 227.33 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -18608,7 +18608,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 191.77 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -19026,7 +19026,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 173.99 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -19104,7 +19104,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 173.99 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -19659,7 +19659,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 209.55 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -19986,7 +19986,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 227.33 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -20497,7 +20497,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 191.77 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -20668,7 +20668,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 173.99 48.26 0)
 			(hide yes)
 			(show_name no)

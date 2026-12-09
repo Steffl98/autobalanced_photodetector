@@ -3337,7 +3337,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_0805_2012Metric_Clipped_2"
 			(at 132.08 94.2848 0)
 			(hide yes)
 			(show_name no)
@@ -3508,7 +3508,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Autobalanced_Photodetector:SOIC-8_3.9x4.9mm_P1.27mm_Clipped"
 			(at 100.33 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4492,7 +4492,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L29.0mm_W12.2mm_P27.50mm_MKT"
+		(property "Footprint" "Autobalanced_Photodetector:C_Rect_L29.0mm_W12.2mm_P27.50mm_MKT_Clipped_2"
 			(at 215.5952 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4582,7 +4582,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Autobalanced_Photodetector:R_0805_2012Metric_Clipped"
 			(at 151.13 98.298 90)
 			(hide yes)
 			(show_name no)
@@ -4920,7 +4920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Autobalanced_Photodetector:SOIC-8_3.9x4.9mm_P1.27mm_Clipped"
 			(at 82.55 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5265,7 +5265,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Autobalanced_Photodetector:SOIC-8_3.9x4.9mm_P1.27mm_Clipped"
 			(at 154.94 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5522,7 +5522,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Autobalanced_Photodetector:R_0805_2012Metric_Clipped_2"
 			(at 171.45 84.328 90)
 			(hide yes)
 			(show_name no)
@@ -5603,7 +5603,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Autobalanced_Photodetector:R_1206_3216Metric_Clipped"
 			(at 193.802 49.53 90)
 			(hide yes)
 			(show_name no)

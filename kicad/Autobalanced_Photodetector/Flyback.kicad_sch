@@ -5488,7 +5488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Autobalanced_Photodetector:R_0805_2012Metric_Clipped"
 			(at 196.85 71.628 90)
 			(hide yes)
 			(show_name no)
@@ -7773,7 +7773,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Autobalanced_Photodetector:Wuerth_750311681"
+		(property "Footprint" "Autobalanced_Photodetector:Wuerth_750311681_Clipped"
 			(at 237.49 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -8454,7 +8454,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_1206_3216Metric_Clipped_2"
 			(at 266.3952 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8812,7 +8812,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "Autobalanced_Photodetector:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal_Clipped"
 			(at 261.62 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9146,7 +9146,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PWP0014H-IPC_A"
+		(property "Footprint" "Autobalanced_Photodetector:PWP0014H-IPC_A_Clipped"
 			(at 125.73 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9350,7 +9350,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Autobalanced_Photodetector:C_0805_2012Metric_Clipped"
 			(at 188.2648 109.22 0)
 			(hide yes)
 			(show_name no)
