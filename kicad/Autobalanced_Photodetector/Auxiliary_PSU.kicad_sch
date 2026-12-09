@@ -5948,16 +5948,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 233.68) (xy 146.05 233.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b9016a3-8470-4b9c-95a8-28ac60ab1ada")
-	)
-	(wire
-		(pts
 			(xy 302.26 135.89) (xy 302.26 138.43)
 		)
 		(stroke
@@ -6148,16 +6138,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 133.35) (xy 146.05 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68145e84-d9c5-441e-846a-3aa2e9688b64")
-	)
-	(wire
-		(pts
 			(xy 322.58 227.33) (xy 322.58 232.41)
 		)
 		(stroke
@@ -6338,7 +6318,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 133.35) (xy 118.11 133.35)
+			(xy 118.11 133.35) (xy 146.05 133.35)
 		)
 		(stroke
 			(width 0)
@@ -6468,7 +6448,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 233.68) (xy 118.11 233.68)
+			(xy 118.11 233.68) (xy 146.05 233.68)
 		)
 		(stroke
 			(width 0)
@@ -9785,7 +9765,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Keystone_5000-5004_Miniature_NoSilk"
 			(at 227.33 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10917,7 +10897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 191.77 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10995,7 +10975,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 209.55 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -11165,7 +11145,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 227.33 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11709,100 +11689,6 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
 					(reference "#FLG1008")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 398.78 123.19 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "383e78dd-1c3b-49d8-bc2b-af9c1f160a59")
-		(property "Reference" "J101"
-			(at 398.78 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x03"
-			(at 398.78 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
-			(at 398.78 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "${KIPRJMOD}/Datasheets/1715734.pdf"
-			(at 398.78 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Phoenix Contact 1715734 (MKDS 1,5/3-5,08)"
-			(at 398.78 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "1715734"
-			(at 398.78 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bbaba4ee-7f07-4930-931e-08b93d0146e6")
-		)
-		(pin "2"
-			(uuid "45bbbb0c-973f-4b7b-b43a-86e5381a9c2e")
-		)
-		(pin "3"
-			(uuid "46079ec4-cfe5-48a0-8fba-172e2ec6e7b2")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
-					(reference "J101")
 					(unit 1)
 				)
 			)
@@ -12399,7 +12285,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 191.77 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12444,18 +12330,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 129.54 233.68 90)
+		(lib_id "Connector:TestPoint")
+		(at 393.7 224.79 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3d198835-4a09-4e48-a189-84ded9cbb2e6")
-		(property "Reference" "C130"
-			(at 128.27 230.632 0)
+		(uuid "3dccef3c-18ce-4cdc-8215-f4a0a7b9271d")
+		(property "Reference" "TP206"
+			(at 400.7 223.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12465,8 +12351,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
-			(at 130.81 230.632 0)
+		(property "Value" "GND"
+			(at 400.7 225.64 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12476,8 +12363,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 133.35 232.7148 0)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+			(at 393.7 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12487,8 +12374,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/Datasheets/KYOCERA_AVX_KGM_X7R.pdf"
-			(at 129.54 233.68 0)
+		(property "Datasheet" "~"
+			(at 393.7 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12498,20 +12385,8 @@
 				)
 			)
 		)
-		(property "Description" "X7R, 25V, +/-10%"
-			(at 129.54 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "KGM31AR71E475KU"
-			(at 129.54 233.68 0)
-			(hide yes)
+		(property "Description" ""
+			(at 393.7 224.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12521,15 +12396,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c9fe5040-64e5-44ed-bffb-e7af4d0c4f60")
-		)
-		(pin "2"
-			(uuid "12452593-3618-441f-8441-040726281896")
+			(uuid "53fca8b1-aa6b-4f20-9998-5e5c300114d7")
 		)
 		(instances
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
-					(reference "C130")
+					(reference "TP206")
 					(unit 1)
 				)
 			)
@@ -12662,7 +12534,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Keystone_5000-5004_Miniature_NoSilk"
 			(at 245.11 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -12723,6 +12595,84 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
 					(reference "TP121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 393.7 123.19 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40f5f1fd-d5d3-47e4-b3d1-8b35faac062c")
+		(property "Reference" "TP209"
+			(at 400.7 122.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 400.7 124.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+			(at 393.7 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 393.7 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 393.7 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d9f9cc0-3a7c-4326-a820-85151643b6b0")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
+					(reference "TP209")
 					(unit 1)
 				)
 			)
@@ -13405,6 +13355,84 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 393.7 125.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54a22c50-8253-420b-8df3-4ec10968e6a1")
+		(property "Reference" "TP210"
+			(at 400.7 124.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "-12V"
+			(at 400.7 126.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+			(at 393.7 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 393.7 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 393.7 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7450dd9c-ed60-4acd-a95d-2672e91aa96e")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
+					(reference "TP210")
 					(unit 1)
 				)
 			)
@@ -14258,100 +14286,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 398.78 224.79 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "62dae99f-8303-460e-8c35-b53be09dc8dd")
-		(property "Reference" "J103"
-			(at 398.78 217.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x03"
-			(at 398.78 232.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
-			(at 398.78 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "${KIPRJMOD}/Datasheets/1715734.pdf"
-			(at 398.78 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Phoenix Contact 1715734 (MKDS 1,5/3-5,08)"
-			(at 398.78 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "1715734"
-			(at 398.78 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d9adc7fc-8aba-4854-ae90-4ef665973871")
-		)
-		(pin "2"
-			(uuid "e81f3169-a58b-4da7-9bcb-b01bf0b7128b")
-		)
-		(pin "3"
-			(uuid "985485a0-6c55-446c-9781-a626c4f1028f")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
-					(reference "J103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 294.64 124.46 0)
 		(mirror y)
@@ -14556,7 +14490,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Keystone_5000-5004_Miniature_NoSilk"
 			(at 173.99 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -15269,6 +15203,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 393.7 222.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7568b36c-5d29-4a51-8b53-73fa1619fc19")
+		(property "Reference" "TP205"
+			(at 400.7 221.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+5V"
+			(at 400.7 223.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+			(at 393.7 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 393.7 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 393.7 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0468a1f-1260-4bf1-8c01-095ad8a6bc34")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
+					(reference "TP205")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LocalPower:GND")
 		(at 185.42 121.92 180)
 		(unit 1)
@@ -15380,7 +15392,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Keystone_5000-5004_Miniature_NoSilk"
 			(at 191.77 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -16266,7 +16278,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Keystone_5000-5004_Miniature_NoSilk"
 			(at 262.89 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -16366,7 +16378,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 209.55 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -16537,7 +16549,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 173.99 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -17201,7 +17213,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 227.33 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -17279,7 +17291,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 209.55 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -17410,6 +17422,84 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
 					(reference "C133")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 393.7 227.33 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a111ac2f-f182-4a50-b27c-aa2cda6b897f")
+		(property "Reference" "TP207"
+			(at 400.7 226.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "-5V"
+			(at 400.7 228.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+			(at 393.7 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 393.7 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 393.7 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6356db10-3bb2-440d-8176-2c0caed376dd")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
+					(reference "TP207")
 					(unit 1)
 				)
 			)
@@ -18269,7 +18359,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 227.33 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -18518,7 +18608,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 191.77 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -18936,7 +19026,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 173.99 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -19014,7 +19104,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 173.99 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -19569,7 +19659,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 209.55 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -19896,7 +19986,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 227.33 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -20407,7 +20497,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 191.77 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -20578,7 +20668,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "Autobalanced_Photodetector:TestPoint_Pad_D1.5mm_NoSilk"
 			(at 173.99 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -21271,6 +21361,84 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
 					(reference "J102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 393.7 120.65 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8699df6-9dc6-4391-ae96-5328fb17dd0a")
+		(property "Reference" "TP208"
+			(at 400.7 119.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+12V"
+			(at 400.7 121.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+			(at 393.7 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 393.7 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 393.7 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0aaaef8c-f03d-4ee4-b5b3-66ce7ad3428b")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
+					(reference "TP208")
 					(unit 1)
 				)
 			)
@@ -22434,98 +22602,6 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
 					(reference "C111")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 129.54 133.35 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fe9a29e4-8245-481d-b0f1-af0b71264f70")
-		(property "Reference" "C117"
-			(at 128.27 130.302 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 130.81 130.302 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 133.35 132.3848 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "${KIPRJMOD}/Datasheets/KYOCERA_AVX_KGM_X7R.pdf"
-			(at 129.54 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "X7R, 25V, +/-10%"
-			(at 129.54 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "KGM31AR71E475KU"
-			(at 129.54 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "741a93ed-79a8-4137-9108-4c5aa0af82d4")
-		)
-		(pin "2"
-			(uuid "dbd31db4-d921-4d73-a0b6-007702af3815")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/b45cc079-fdc2-44d5-b478-54598c3f31dc"
-					(reference "C117")
 					(unit 1)
 				)
 			)

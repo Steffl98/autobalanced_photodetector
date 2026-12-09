@@ -37,3 +37,93 @@
     (condition "A.Type == 'Pad'"))
 
 #----------------------------------------------------------------------------------------------------
+
+# Layout screening thresholds only; not an insulation or touch-safety approval.
+# FLY_DR: RCD estimate ~75 V including clamp rise; use 100 V as a
+# provisional layout envelope until the actual turn-off peak is verified.
+# Keep this before the secondary HV rules so they win on mixed pairs.
+(rule "Flyback primary switch clearance"
+    (constraint clearance (min 0.6mm))
+    (condition "A.NetName != B.NetName && (A.NetName == 'FLY_DR' || B.NetName == 'FLY_DR')"))
+
+(rule "HV mixed-voltage clearance"
+    (constraint clearance (min 2mm))
+    (condition "A.NetName != B.NetName && (A.NetName == '*/HV_RAW_*' || B.NetName == '*/HV_RAW_*' || A.NetName == '*/HV_BIAS_*' || B.NetName == '*/HV_BIAS_*' || A.NetName == 'Net-(D6-A)' || B.NetName == 'Net-(D6-A)' || A.NetName == 'Net-(D7-K)' || B.NetName == 'Net-(D7-K)' || A.NetName == 'Net-(Q1-D)' || B.NetName == 'Net-(Q1-D)' || A.NetName == 'Net-(Q4-D)' || B.NetName == 'Net-(Q4-D)')"))
+
+# Local T1 secondary escape only; not primary-to-secondary or rectifier spacing.
+(rule "T1 secondary escape clearance"
+    (layer "F.Cu")
+    (constraint clearance (min 1.25mm))
+    (condition "A.intersectsFrontCourtyard('T1') && B.intersectsFrontCourtyard('T1') && (((A.NetName == 'Net-(D6-A)' || A.NetName == 'Net-(D7-K)') && (B.NetName == '/Auxiliary_PSU/PWRGND' || (B.Type == 'Pad' && B.Reference == 'T1' && B.NetName == ''))) || ((B.NetName == 'Net-(D6-A)' || B.NetName == 'Net-(D7-K)') && (A.NetName == '/Auxiliary_PSU/PWRGND' || (A.Type == 'Pad' && A.Reference == 'T1' && A.NetName == ''))))"))
+
+# Same branch across the populated 10-ohm series resistors R1 and R23 only.
+(rule "Post-regulator series resistor clearance"
+    (constraint clearance (min 0.6mm))
+    (condition "((A.NetName == '/Flyback/HV_RAW_POS' && B.NetName == 'Net-(Q1-D)') || (B.NetName == '/Flyback/HV_RAW_POS' && A.NetName == 'Net-(Q1-D)') || (A.NetName == '/Flyback/HV_RAW_NEG' && B.NetName == 'Net-(Q4-D)') || (B.NetName == '/Flyback/HV_RAW_NEG' && A.NetName == 'Net-(Q4-D)'))"))
+
+# Local drain-tab escape against Q1's gate and source pads only.
+(rule "Q1 drain tab escape clearance"
+    (layer "F.Cu")
+    (constraint clearance (min 1.4mm))
+    (condition "((A.NetName == 'Net-(Q1-D)' && B.Type == 'Pad' && B.Reference == 'Q1' && (B.NetName == 'Net-(D1-K)' || B.NetName == '/Photodetector/HV_BIAS_POS')) || (B.NetName == 'Net-(Q1-D)' && A.Type == 'Pad' && A.Reference == 'Q1' && (A.NetName == 'Net-(D1-K)' || A.NetName == '/Photodetector/HV_BIAS_POS')))"))
+
+(rule "Q1 local drain and gate-source routing"
+    (layer "F.Cu")
+    (constraint clearance (min 1.4mm))
+    (condition "A.intersectsFrontCourtyard('Q1') && B.intersectsFrontCourtyard('Q1') && (A.Type == 'Track' || A.Type == 'Via' || B.Type == 'Track' || B.Type == 'Via') && (A.Type == 'Track' || A.Type == 'Via' || (A.Type == 'Pad' && A.Reference == 'Q1')) && (B.Type == 'Track' || B.Type == 'Via' || (B.Type == 'Pad' && B.Reference == 'Q1')) && ((A.NetName == 'Net-(Q1-D)' && (B.NetName == 'Net-(D1-K)' || B.NetName == '/Photodetector/HV_BIAS_POS')) || (B.NetName == 'Net-(Q1-D)' && (A.NetName == 'Net-(D1-K)' || A.NetName == '/Photodetector/HV_BIAS_POS')))"))
+
+(rule "Q1 gate via at D1"
+    (layer "F.Cu")
+    (constraint clearance (min 1.4mm))
+    (condition "((A.Type == 'Via' && A.NetName == 'Net-(D1-K)' && A.intersectsFrontCourtyard('D1') && B.NetName == 'Net-(Q1-D)' && B.intersectsFrontCourtyard('Q1') && (B.Type == 'Track' || (B.Type == 'Pad' && B.Reference == 'Q1'))) || (B.Type == 'Via' && B.NetName == 'Net-(D1-K)' && B.intersectsFrontCourtyard('D1') && A.NetName == 'Net-(Q1-D)' && A.intersectsFrontCourtyard('Q1') && (A.Type == 'Track' || (A.Type == 'Pad' && A.Reference == 'Q1'))))"))
+
+(rule "HV raw and bias surface spacing"
+    (layer outer)
+    (constraint creepage (min 3.2mm))
+    (condition "A.NetName != B.NetName && (A.NetName == '*/HV_RAW_*' || B.NetName == '*/HV_RAW_*' || A.NetName == '*/HV_BIAS_*' || B.NetName == '*/HV_BIAS_*')"))
+
+(rule "HV opposite polarity"
+    (constraint clearance (min 4mm))
+    (condition "((A.NetName == '*/HV_RAW_POS' || A.NetName == '*/HV_BIAS_POS' || A.NetName == 'Net-(D6-A)' || A.NetName == 'Net-(Q1-D)') && (B.NetName == '*/HV_RAW_NEG' || B.NetName == '*/HV_BIAS_NEG' || B.NetName == 'Net-(D7-K)' || B.NetName == 'Net-(Q4-D)')) || ((B.NetName == '*/HV_RAW_POS' || B.NetName == '*/HV_BIAS_POS' || B.NetName == 'Net-(D6-A)' || B.NetName == 'Net-(Q1-D)') && (A.NetName == '*/HV_RAW_NEG' || A.NetName == '*/HV_BIAS_NEG' || A.NetName == 'Net-(D7-K)' || A.NetName == 'Net-(Q4-D)'))"))
+
+#----------------------------------------------------------------------------------------------------
+# Photodetector / post-regulator
+
+# Pad pitch within one package
+(rule "Intra-footprint pad spacing (package inherent)"
+    (constraint clearance (min 0.2mm))
+    (constraint creepage (min 0.2mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == B.Reference"))
+
+(rule "TO-18 socket pin escape"
+    (constraint clearance (min 0.8mm))
+    (condition "(A.intersectsCourtyard('D201') && B.intersectsCourtyard('D201') && ((A.Type == 'Pad' && A.Reference == 'D201' && B.Type == 'Track') || (B.Type == 'Pad' && B.Reference == 'D201' && A.Type == 'Track'))) || (A.intersectsCourtyard('D202') && B.intersectsCourtyard('D202') && ((A.Type == 'Pad' && A.Reference == 'D202' && B.Type == 'Track') || (B.Type == 'Pad' && B.Reference == 'D202' && A.Type == 'Track')))"))
+
+# Gate vs drain/source: only the regulator headroom (clamped by D1/D4)
+(rule "Post-regulator gate vs drain/source/raw"
+    (layer outer)
+    (constraint clearance (min 1.4mm))
+    (constraint creepage (min 1.4mm))
+    (condition "((A.NetName == 'Net-(D1-K)' || A.NetName == 'Net-(D4-A)') && (B.NetName == 'Net-(Q1-D)' || B.NetName == 'Net-(Q4-D)' || B.NetName == '*/HV_BIAS_*' || B.NetName == '*/HV_RAW_*')) || ((B.NetName == 'Net-(D1-K)' || B.NetName == 'Net-(D4-A)') && (A.NetName == 'Net-(Q1-D)' || A.NetName == 'Net-(Q4-D)' || A.NetName == '*/HV_BIAS_*' || A.NetName == '*/HV_RAW_*'))"))
+
+(rule "Post-regulator series resistor creepage"
+    (constraint clearance (min 0.6mm))
+    (constraint creepage (min 0.6mm))
+    (condition "((A.NetName == '/Flyback/HV_RAW_POS' && B.NetName == 'Net-(Q1-D)') || (B.NetName == '/Flyback/HV_RAW_POS' && A.NetName == 'Net-(Q1-D)') || (A.NetName == '/Flyback/HV_RAW_NEG' && B.NetName == 'Net-(Q4-D)') || (B.NetName == '/Flyback/HV_RAW_NEG' && A.NetName == 'Net-(Q4-D)'))"))
+
+(rule "Photodetector crammed courtyards"
+    (constraint courtyard_clearance (min 0mm))
+    (severity ignore)
+    (condition "(A.Reference == 'K1' || A.Reference == 'K2' || A.Reference == 'D201' || A.Reference == 'D202' || A.Reference == 'U6' || A.Reference == 'C28' || A.Reference == 'R34' || A.Reference == 'C144' || A.Reference == 'C145' || A.Reference == 'C146' || A.Reference == 'C147' || A.Reference == 'C414' || A.Reference == 'C415' || A.Reference == 'D109' || A.Reference == 'D110' || A.Reference == 'U8' || A.Reference == 'U9' || A.Reference == 'C104' || A.Reference == 'C108' || A.Reference == 'C401' || A.Reference == 'C402' || A.Reference == 'C403' || A.Reference == 'C404' || A.Reference == 'C405' || A.Reference == 'R401' || A.Reference == 'R402' || A.Reference == 'R403' || A.Reference == 'R404' || A.Reference == 'R405' || A.Reference == 'R406' || A.Reference == 'R407' || A.Reference == 'R410' || A.Reference == 'C143' || A.Reference == 'C120' || A.Reference == 'C121' || A.Reference == 'NT1') && (B.Reference == 'K1' || B.Reference == 'K2' || B.Reference == 'D201' || B.Reference == 'D202' || B.Reference == 'U6' || B.Reference == 'C28' || B.Reference == 'R34' || B.Reference == 'C144' || B.Reference == 'C145' || B.Reference == 'C146' || B.Reference == 'C147' || B.Reference == 'C414' || B.Reference == 'C415' || B.Reference == 'D109' || B.Reference == 'D110' || B.Reference == 'U8' || B.Reference == 'U9' || B.Reference == 'C104' || B.Reference == 'C108' || B.Reference == 'C401' || B.Reference == 'C402' || B.Reference == 'C403' || B.Reference == 'C404' || B.Reference == 'C405' || B.Reference == 'R401' || B.Reference == 'R402' || B.Reference == 'R403' || B.Reference == 'R404' || B.Reference == 'R405' || B.Reference == 'R406' || B.Reference == 'R407' || B.Reference == 'R410' || B.Reference == 'C143' || B.Reference == 'C120' || B.Reference == 'C121' || B.Reference == 'NT1')"))
+
+(rule "Accepted colleague courtyard overlaps"
+    (constraint courtyard_clearance (min 0mm))
+    (severity ignore)
+    (condition "(A.Reference == 'TP127' && (B.Reference == 'R55' || B.Reference == 'C25')) || (B.Reference == 'TP127' && (A.Reference == 'R55' || A.Reference == 'C25')) || (A.Reference == 'R1' && B.Reference == 'C31') || (B.Reference == 'R1' && A.Reference == 'C31')"))
+
+
+# GND guard inside the TO-18 socket
+(rule "Socket guard (GND in TO-18 socket core)"
+    (constraint clearance (min 0.3mm))
+    (constraint creepage (min 0.3mm))
+    (condition "!(A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == B.Reference) && ((A.NetName == '/Auxiliary_PSU/PWRGND' && B.NetName != '' && (B.intersectsCourtyard('D201') || B.intersectsCourtyard('D202'))) || (B.NetName == '/Auxiliary_PSU/PWRGND' && A.NetName != '' && (A.intersectsCourtyard('D201') || A.intersectsCourtyard('D202'))))"))
