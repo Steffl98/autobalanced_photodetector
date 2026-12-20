@@ -4523,6 +4523,12 @@
 		(uuid "1a5f4c97-c3f5-4032-b33b-5b78283463d7")
 	)
 	(junction
+		(at 132.08 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b688290-4ca4-47b0-bc77-84fa7623d4de")
+	)
+	(junction
 		(at 233.68 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4926,16 +4932,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 101.6) (xy 132.08 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "070db128-27fe-474d-9efc-3c914cb46a71")
-	)
-	(wire
-		(pts
 			(xy 300.99 153.67) (xy 317.5 153.67)
 		)
 		(stroke
@@ -5026,6 +5022,26 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 101.6) (xy 132.08 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13d85410-9423-4111-a0cb-83d46c3cddd9")
+	)
+	(wire
+		(pts
+			(xy 132.08 86.36) (xy 139.7 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16500f05-e576-4864-914a-c39af106fd76")
+	)
+	(wire
+		(pts
 			(xy 52.07 168.91) (xy 52.07 163.83)
 		)
 		(stroke
@@ -5083,16 +5099,6 @@
 			(type default)
 		)
 		(uuid "1fdd58c0-9abb-4c49-a2eb-700dfa257af1")
-	)
-	(wire
-		(pts
-			(xy 132.08 86.36) (xy 154.94 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "205152af-676a-46a1-9406-35043e71ddc9")
 	)
 	(wire
 		(pts
@@ -5426,6 +5432,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 101.6) (xy 118.11 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "519d2655-b51d-4acc-9fff-5b4ca04e267b")
+	)
+	(wire
+		(pts
 			(xy 300.99 151.13) (xy 300.99 153.67)
 		)
 		(stroke
@@ -5736,6 +5752,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 101.6) (xy 118.11 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8beacdbb-6409-4028-a9aa-03b77e336726")
+	)
+	(wire
+		(pts
 			(xy 201.93 88.9) (xy 210.82 88.9)
 		)
 		(stroke
@@ -5923,6 +5949,16 @@
 			(type default)
 		)
 		(uuid "9ce01524-dc56-4c63-ad65-07e7dcbff027")
+	)
+	(wire
+		(pts
+			(xy 147.32 86.36) (xy 154.94 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0917987-ae7b-4f8e-a665-ee92de5ecb97")
 	)
 	(wire
 		(pts
@@ -6443,16 +6479,6 @@
 			(type default)
 		)
 		(uuid "e6e3fb65-0c0e-441c-8c97-91cdbe8f78de")
-	)
-	(wire
-		(pts
-			(xy 118.11 138.43) (xy 118.11 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8cdeb10-d6bd-4007-9303-90bc975e93ad")
 	)
 	(wire
 		(pts
@@ -10475,6 +10501,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 143.51 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59baa841-b785-48c1-8f89-457d8feff024")
+		(property "Reference" "R408"
+			(at 143.51 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "16k"
+			(at 143.51 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 143.51 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 143.51 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c395753-3f1d-4988-bf7a-8e2452dddec3")
+		)
+		(pin "2"
+			(uuid "e3cb4097-b3e1-4250-83b4-73203a324fbf")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "R408")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LocalPower:VEE")
 		(at 114.3 21.59 270)
 		(unit 1)
@@ -11206,6 +11312,86 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
 					(reference "C121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 125.73 101.6 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e5d2e82-ec50-4172-a011-48990f8d84c7")
+		(property "Reference" "R409"
+			(at 125.73 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "16k"
+			(at 125.73 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 125.73 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 125.73 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d7dcbd8-0d50-4049-a6ed-be0600af0a3a")
+		)
+		(pin "2"
+			(uuid "75e10237-de4e-43c1-88c2-473d1264d6a5")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "R409")
 					(unit 1)
 				)
 			)
