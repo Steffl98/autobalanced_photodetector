@@ -1351,843 +1351,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Lorlin:CK1051"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "S"
-				(at 0 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "CK1051"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Lorlin:CK1051"
-				(at 19.05 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/0197f2b688f2d2329b56ed87f1a14802.pdf"
-				(at 19.05 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "Rotary wafer switch,metric,BBM,3P 4way 150 mA@ 250V, 4 Way Rotary Switch, 250 V ac, 250 V dc"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" ""
-				(at 19.05 -394.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "Lorlin"
-				(at 19.05 -494.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "CK1051"
-				(at 19.05 -594.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "105-CK1051"
-				(at 19.05 -694.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Lorlin/CK1051?qs=Jslch3jnSjlf1Y7sk4aj8w%3D%3D"
-				(at 19.05 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Part Number" ""
-				(at 19.05 -894.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Price/Stock" ""
-				(at 19.05 -994.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "CK1051_1_1"
-				(rectangle
-					(start -7.62 7.62)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 0) (xy -3.81 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -3.81 0)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.36 0) (xy 2.09 5.08)
-					)
-					(stroke
-						(width 0.35)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 5.08)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 7.62 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 2.54)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 7.62 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 0)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 7.62 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 -2.54)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 12.7 5.08 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 2.54 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 0 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 -2.54 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(symbol "CK1051_2_1"
-				(rectangle
-					(start -7.62 7.62)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 0) (xy -3.81 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -3.81 0)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.36 0) (xy 2.09 5.08)
-					)
-					(stroke
-						(width 0.35)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 5.08)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 7.62 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 2.54)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 7.62 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 0)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 7.62 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 -2.54)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 12.7 5.08 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 2.54 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 0 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 -2.54 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(symbol "CK1051_3_1"
-				(rectangle
-					(start -7.62 7.62)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 0) (xy -3.81 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -3.81 0)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.36 0) (xy 2.09 5.08)
-					)
-					(stroke
-						(width 0.35)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 5.08)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 7.62 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 2.54)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 7.62 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 0)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 7.62 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 -2.54)
-					(radius 0.45)
-					(stroke
-						(width 0.2)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 12.7 5.08 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 2.54 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 0 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 -2.54 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "OPA4192:OPA4192IPWR"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3415,6 +2578,196 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_SPDT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPDT_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "TMUX6136:TMUX6136PWR"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4498,23 +3851,21 @@
 		)
 		(uuid "c675f0b3-38c0-445c-98b7-0cfb0e984145")
 	)
+	(text "During RESET, U8C retains a finite gain due to R411 and the TMUX on-resistance.\nU9A disconnects the controller output from the subsequent control stage."
+		(exclude_from_sim no)
+		(at 266.7 78.486 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cf37cc8c-186a-4a52-ac65-ff8b074a9c68")
+	)
 	(junction
 		(at 152.4 209.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "165e79dc-b475-4bbb-b806-c82900e7f52c")
-	)
-	(junction
-		(at 59.69 207.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "170db208-3111-4dbf-93b2-490afa10b980")
-	)
-	(junction
-		(at 210.82 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "17a2c0d3-b129-4625-9122-f665b54d8540")
 	)
 	(junction
 		(at 273.05 104.14)
@@ -4529,7 +3880,7 @@
 		(uuid "1b688290-4ca4-47b0-bc77-84fa7623d4de")
 	)
 	(junction
-		(at 233.68 101.6)
+		(at 233.68 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24d39dcb-5775-465e-852e-4caca1d1d3d7")
@@ -4545,6 +3896,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29e1abd0-6fa8-4620-aec0-db0dc6c28388")
+	)
+	(junction
+		(at 233.68 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36282c78-2830-4dbf-b138-487700167c59")
 	)
 	(junction
 		(at 227.33 17.78)
@@ -4607,12 +3964,6 @@
 		(uuid "5b712a4e-83f2-4759-8d57-f12fbb4e364e")
 	)
 	(junction
-		(at 59.69 209.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ce368e0-6909-4f68-b9d9-1fb28520ccba")
-	)
-	(junction
 		(at 154.94 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4625,28 +3976,10 @@
 		(uuid "60576ce8-8770-46f4-af9a-9527a3b606bc")
 	)
 	(junction
-		(at 255.27 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6aa2ba11-cebc-4a21-b6ad-440684006410")
-	)
-	(junction
-		(at 233.68 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6ec6aa14-930c-4678-af17-a5a810748a82")
-	)
-	(junction
 		(at 139.7 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70719521-9cc5-4c29-b37d-b7d5a5340bda")
-	)
-	(junction
-		(at 273.05 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "75fa6a43-248c-4bfa-9ab4-7b3a2702cbfe")
 	)
 	(junction
 		(at 280.67 21.59)
@@ -4673,12 +4006,6 @@
 		(uuid "80d0815b-bbe8-4842-85c6-e53f1080edaa")
 	)
 	(junction
-		(at 273.05 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "870316f8-6849-491e-8399-a309dab46f20")
-	)
-	(junction
 		(at 78.74 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4697,12 +4024,6 @@
 		(uuid "8ae0be63-68db-4821-90fb-25a94608b693")
 	)
 	(junction
-		(at 59.69 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9a6b541f-d59b-4df0-8665-5eaa75d1da2d")
-	)
-	(junction
 		(at 52.07 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4713,6 +4034,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9f7f01c0-dcdf-408c-b36d-2e8664829e08")
+	)
+	(junction
+		(at 233.68 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7d718d2-32ff-4909-bb8c-8229c09d76fc")
 	)
 	(junction
 		(at 182.88 88.9)
@@ -4733,10 +4060,10 @@
 		(uuid "b137e2d8-48ab-491e-a68d-d039571c28a9")
 	)
 	(junction
-		(at 300.99 151.13)
+		(at 210.82 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b2775367-e2bd-4b07-9887-2223490b99fb")
+		(uuid "b3d4ff25-638e-46a0-b730-5449c7d36ccf")
 	)
 	(junction
 		(at 355.6 101.6)
@@ -4769,18 +4096,6 @@
 		(uuid "bf90264d-39e6-455e-af73-3914a37b8e51")
 	)
 	(junction
-		(at 300.99 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c6db58b0-70b8-4d0e-b6f2-e8527e257c91")
-	)
-	(junction
-		(at 59.69 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cfa6837c-c033-4d48-9a4c-03e92e23482f")
-	)
-	(junction
 		(at 167.64 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4798,16 +4113,6 @@
 		(color 0 0 0 0)
 		(uuid "ebc3314f-d109-4205-abe2-b59352a1aff3")
 	)
-	(junction
-		(at 233.68 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f100dfbf-654f-4896-9307-772dde2aab0d")
-	)
-	(no_connect
-		(at 40.64 204.47)
-		(uuid "1514f7e7-8ba2-43b6-9871-482fc06792d6")
-	)
 	(no_connect
 		(at 283.21 44.45)
 		(uuid "39193e91-3dee-4b32-8010-d87259759880")
@@ -4821,8 +4126,8 @@
 		(uuid "93cd14e7-c54a-4aa8-baf9-58610e7973f1")
 	)
 	(no_connect
-		(at 41.91 158.75)
-		(uuid "9f8862dc-31ff-4202-a97c-17af971b42f5")
+		(at 33.02 158.75)
+		(uuid "b1c52176-60a8-4139-83e6-a89290e56494")
 	)
 	(no_connect
 		(at 278.13 44.45)
@@ -4833,7 +4138,11 @@
 		(uuid "d22295cb-79c3-477c-a161-37b9a419c259")
 	)
 	(no_connect
-		(at 265.43 64.77)
+		(at 31.75 207.01)
+		(uuid "f0785a35-95e1-4ee7-beac-2a299907c379")
+	)
+	(no_connect
+		(at 269.24 64.77)
 		(uuid "f8706661-373e-412f-acac-3a6fda17dd4d")
 	)
 	(bus_entry
@@ -4932,6 +4241,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 62.23) (xy 243.84 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "078e5d2f-68d6-4ab3-81e4-613300d31268")
+	)
+	(wire
+		(pts
 			(xy 300.99 153.67) (xy 317.5 153.67)
 		)
 		(stroke
@@ -4939,16 +4258,6 @@
 			(type default)
 		)
 		(uuid "083fb72a-e319-4f2d-9456-8d976a039dfa")
-	)
-	(wire
-		(pts
-			(xy 293.37 153.67) (xy 300.99 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08ff1d1f-7688-4c25-be6d-0cbc4c481067")
 	)
 	(bus
 		(pts
@@ -4982,6 +4291,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 62.23) (xy 234.95 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f320871-3d68-45e5-a15e-501073c4abeb")
+	)
+	(wire
+		(pts
 			(xy 25.4 50.8) (xy 50.8 50.8)
 		)
 		(stroke
@@ -5002,17 +4321,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 207.01) (xy 59.69 209.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "122fd84c-140d-438a-915e-34800ad8c422")
-	)
-	(wire
-		(pts
-			(xy 59.69 209.55) (xy 59.69 212.09)
+			(xy 59.69 207.01) (xy 59.69 212.09)
 		)
 		(stroke
 			(width 0)
@@ -5082,13 +4391,13 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 88.9) (xy 210.82 101.6)
+			(xy 226.06 99.06) (xy 226.06 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1fc268ae-ad81-44fb-97d1-412b0ef76084")
+		(uuid "1e36aabc-83b9-4115-ab62-93c312524ef4")
 	)
 	(wire
 		(pts
@@ -5099,16 +4408,6 @@
 			(type default)
 		)
 		(uuid "1fdd58c0-9abb-4c49-a2eb-700dfa257af1")
-	)
-	(wire
-		(pts
-			(xy 293.37 151.13) (xy 300.99 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24a02cf0-00dd-47cd-87a9-5456faea3a63")
 	)
 	(wire
 		(pts
@@ -5142,6 +4441,26 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 50.8) (xy 252.73 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "287f0ffa-94d2-4439-ae53-141891273d27")
+	)
+	(wire
+		(pts
+			(xy 233.68 105.41) (xy 233.68 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2989c93b-18cf-4e43-bb11-43ae6af5eee4")
+	)
+	(wire
+		(pts
 			(xy 213.36 17.78) (xy 213.36 22.86)
 		)
 		(stroke
@@ -5159,16 +4478,6 @@
 			(type default)
 		)
 		(uuid "2be11030-abd4-4f7a-bdb3-08850d00cb6d")
-	)
-	(wire
-		(pts
-			(xy 240.03 62.23) (xy 233.68 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d623a44-bb9c-4f58-9883-f141e9d983b3")
 	)
 	(wire
 		(pts
@@ -5262,6 +4571,26 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 88.9) (xy 210.82 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36765e27-450e-46c7-8f65-72fedb910a10")
+	)
+	(wire
+		(pts
+			(xy 16.51 161.29) (xy 22.86 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "368940ac-d13f-42ff-be22-aefe88cab66a")
+	)
+	(wire
+		(pts
 			(xy 275.59 21.59) (xy 275.59 20.32)
 		)
 		(stroke
@@ -5292,17 +4621,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 148.59) (xy 300.99 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3951fba1-6796-4d27-a776-ea7ef48fd58b")
-	)
-	(wire
-		(pts
-			(xy 265.43 59.69) (xy 273.05 59.69)
+			(xy 269.24 59.69) (xy 273.05 59.69)
 		)
 		(stroke
 			(width 0)
@@ -5322,7 +4641,17 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 83.82) (xy 260.35 83.82)
+			(xy 223.52 99.06) (xy 226.06 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3da7b453-3f09-4b35-b402-093b38b76d52")
+	)
+	(wire
+		(pts
+			(xy 233.68 83.82) (xy 260.35 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5339,6 +4668,16 @@
 			(type default)
 		)
 		(uuid "419ff58c-187e-4592-841e-9f67e7af6553")
+	)
+	(wire
+		(pts
+			(xy 15.24 209.55) (xy 21.59 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42632f8e-c5a4-4272-895e-e9c0479c2d79")
 	)
 	(wire
 		(pts
@@ -5369,6 +4708,16 @@
 			(type default)
 		)
 		(uuid "45bf4040-8d78-424b-9fe6-4402f5c2ccbf")
+	)
+	(wire
+		(pts
+			(xy 33.02 163.83) (xy 52.07 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48b1a51c-b22b-48d9-9d39-deb901c19a7f")
 	)
 	(wire
 		(pts
@@ -5472,27 +4821,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 93.98) (xy 233.68 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6820e912-6df4-49e3-a74e-5fdcef771c66")
-	)
-	(wire
-		(pts
-			(xy 273.05 73.66) (xy 273.05 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69664f45-c230-4c07-b487-4f23f4c45bd8")
-	)
-	(wire
-		(pts
-			(xy 267.97 153.67) (xy 261.62 153.67)
+			(xy 261.62 153.67) (xy 274.32 153.67)
 		)
 		(stroke
 			(width 0)
@@ -5522,7 +4851,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 62.23) (xy 233.68 101.6)
+			(xy 233.68 62.23) (xy 233.68 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5642,6 +4971,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 83.82) (xy 233.68 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b178927-27d0-4ca0-9711-cebad8497fc2")
+	)
+	(wire
+		(pts
 			(xy 35.56 17.78) (xy 43.18 17.78)
 		)
 		(stroke
@@ -5649,16 +4988,6 @@
 			(type default)
 		)
 		(uuid "7b31593b-05ea-4118-9a7f-d642407109be")
-	)
-	(wire
-		(pts
-			(xy 226.06 101.6) (xy 233.68 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7be90bbf-8632-4e24-b36f-654dd39d9f09")
 	)
 	(wire
 		(pts
@@ -5782,16 +5111,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 156.21) (xy 59.69 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e991ce7-2484-4ca1-b094-d67ba8e2e364")
-	)
-	(wire
-		(pts
 			(xy 78.74 255.27) (xy 99.06 255.27)
 		)
 		(stroke
@@ -5842,16 +5161,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 161.29) (xy 59.69 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93a30f6b-d5b5-4bfd-bb33-48d5bd07c115")
-	)
-	(wire
-		(pts
 			(xy 35.56 21.59) (xy 43.18 21.59)
 		)
 		(stroke
@@ -5859,16 +5168,6 @@
 			(type default)
 		)
 		(uuid "94510218-0d94-4731-8182-9f6ca2786f0b")
-	)
-	(wire
-		(pts
-			(xy 267.97 93.98) (xy 273.05 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94c902b7-144e-4f1f-864c-d8925d2fce22")
 	)
 	(wire
 		(pts
@@ -5902,6 +5201,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 104.14) (xy 226.06 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99448e59-6d56-4d33-ada7-704395088b78")
+	)
+	(wire
+		(pts
 			(xy 132.08 106.68) (xy 132.08 119.38)
 		)
 		(stroke
@@ -5929,6 +5238,16 @@
 			(type default)
 		)
 		(uuid "9babd53e-399d-4d44-9859-bd8c8ae0ea1c")
+	)
+	(wire
+		(pts
+			(xy 223.52 104.14) (xy 226.06 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bca5ed8-1b21-4040-9432-363358e3f40b")
 	)
 	(wire
 		(pts
@@ -6062,6 +5381,16 @@
 	)
 	(wire
 		(pts
+			(xy 284.48 151.13) (xy 300.99 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1808202-0102-4a13-8291-4510d755a6cd")
+	)
+	(wire
+		(pts
 			(xy 167.64 189.23) (xy 175.26 189.23)
 		)
 		(stroke
@@ -6069,6 +5398,16 @@
 			(type default)
 		)
 		(uuid "b29fece1-4798-42f6-a2c6-9359e3fb94ff")
+	)
+	(wire
+		(pts
+			(xy 213.36 101.6) (xy 210.82 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2e85c52-9a99-4816-80a9-0fa1d480ba07")
 	)
 	(wire
 		(pts
@@ -6112,16 +5451,6 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 148.59) (xy 300.99 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9120cc1-2fce-447b-b49f-6351c7551a77")
-	)
-	(wire
-		(pts
 			(xy 267.97 83.82) (xy 273.05 83.82)
 		)
 		(stroke
@@ -6139,6 +5468,16 @@
 			(type default)
 		)
 		(uuid "bd97b4d7-91e0-40a2-b289-ae934d37ddbf")
+	)
+	(wire
+		(pts
+			(xy 284.48 156.21) (xy 300.99 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdae0b3c-e1b3-498c-b1c2-750e7306177a")
 	)
 	(wire
 		(pts
@@ -6210,16 +5549,6 @@
 		)
 		(uuid "c5c3acd0-bf61-484e-92f1-a6626e40ec06")
 	)
-	(wire
-		(pts
-			(xy 59.69 161.29) (xy 59.69 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6229041-6236-40a5-9cdd-7a2657cd4dd6")
-	)
 	(bus
 		(pts
 			(xy 104.14 13.97) (xy 104.14 25.4)
@@ -6262,16 +5591,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 83.82) (xy 255.27 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd0928ed-ec46-4b96-8928-590987448dc6")
-	)
-	(wire
-		(pts
 			(xy 167.64 138.43) (xy 118.11 138.43)
 		)
 		(stroke
@@ -6299,26 +5618,6 @@
 			(type default)
 		)
 		(uuid "d4198fe2-c9d3-4348-ad01-760a5aabc2d8")
-	)
-	(wire
-		(pts
-			(xy 267.97 73.66) (xy 273.05 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4bb431a-decd-4b2e-b0a2-34dbe46388d6")
-	)
-	(wire
-		(pts
-			(xy 41.91 163.83) (xy 52.07 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5860374-4da6-43f9-bfde-fb58bcc36304")
 	)
 	(wire
 		(pts
@@ -6372,16 +5671,6 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 156.21) (xy 300.99 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de480a3c-5900-494b-a888-1bdb9f692120")
-	)
-	(wire
-		(pts
 			(xy 210.82 76.2) (xy 210.82 88.9)
 		)
 		(stroke
@@ -6432,7 +5721,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 73.66) (xy 273.05 59.69)
+			(xy 273.05 59.69) (xy 273.05 104.14)
 		)
 		(stroke
 			(width 0)
@@ -6449,16 +5738,6 @@
 			(type default)
 		)
 		(uuid "e5857b4a-7485-485a-8226-198e79fbf76b")
-	)
-	(wire
-		(pts
-			(xy 255.27 73.66) (xy 255.27 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5ddc09c-3f5c-4f2a-bb83-eb7d5bd049a5")
 	)
 	(wire
 		(pts
@@ -6492,16 +5771,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 83.82) (xy 242.57 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e962abb8-cff0-49f1-b2c8-4aa7dc519380")
-	)
-	(wire
-		(pts
 			(xy 144.78 152.4) (xy 124.46 152.4)
 		)
 		(stroke
@@ -6519,6 +5788,16 @@
 			(type default)
 		)
 		(uuid "ebf3938d-b4b0-45ae-9f6a-32abd6e3e583")
+	)
+	(wire
+		(pts
+			(xy 31.75 212.09) (xy 48.26 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edfa2623-c18f-451e-b074-7b58ad074822")
 	)
 	(wire
 		(pts
@@ -6572,16 +5851,6 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 101.6) (xy 218.44 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5f6bdc3-0965-40b9-ac46-280b69b380a3")
-	)
-	(wire
-		(pts
 			(xy 273.05 104.14) (xy 295.91 104.14)
 		)
 		(stroke
@@ -6599,36 +5868,6 @@
 			(type default)
 		)
 		(uuid "f74094dd-cd3a-48be-8d1a-e68fdf652de1")
-	)
-	(wire
-		(pts
-			(xy 40.64 212.09) (xy 48.26 212.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f782c1c5-7041-40d6-bfeb-fc3de19fd7e0")
-	)
-	(wire
-		(pts
-			(xy 40.64 209.55) (xy 59.69 209.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f79df9d2-5ee3-4cfa-a7da-c36a2960e0b9")
-	)
-	(wire
-		(pts
-			(xy 40.64 207.01) (xy 59.69 207.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fad9741c-f3cf-43ab-8d8d-e5555828b53f")
 	)
 	(wire
 		(pts
@@ -6652,16 +5891,6 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 73.66) (xy 255.27 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcccf7ee-4d83-4ef8-9135-5532a59921ff")
-	)
-	(wire
-		(pts
 			(xy 359.41 116.84) (xy 359.41 106.68)
 		)
 		(stroke
@@ -6672,7 +5901,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 156.21) (xy 59.69 161.29)
+			(xy 59.69 156.21) (xy 59.69 163.83)
 		)
 		(stroke
 			(width 0)
@@ -7639,7 +6868,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 246.38 83.82 90)
+		(at 229.87 105.41 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7649,7 +6878,7 @@
 		(dnp no)
 		(uuid "1e4c0308-5898-4efc-a1ce-7f08198476cc")
 		(property "Reference" "R403"
-			(at 246.38 81.28 90)
+			(at 229.87 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7658,8 +6887,8 @@
 				)
 			)
 		)
-		(property "Value" "100k"
-			(at 246.38 86.36 90)
+		(property "Value" "200k"
+			(at 229.87 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7669,7 +6898,7 @@
 			)
 		)
 		(property "Footprint" "Autobalanced_Photodetector:R_0603_1608Metric_Clipped"
-			(at 246.38 83.82 90)
+			(at 229.87 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7681,7 +6910,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 83.82 90)
+			(at 229.87 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7693,7 +6922,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 246.38 83.82 90)
+			(at 229.87 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7712,86 +6941,6 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
 					(reference "R403")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 264.16 93.98 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1f884a36-96c1-445f-a4df-07970561830e")
-		(property "Reference" "C404"
-			(at 264.16 90.932 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "10p"
-			(at 264.16 97.028 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 264.16 93.98 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 93.98 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 264.16 93.98 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "31e79109-51ee-44f2-97ad-2cae19a4fd0b")
-		)
-		(pin "2"
-			(uuid "3eb6443f-2203-4a1b-be63-05565d2f5223")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "C404")
 					(unit 1)
 				)
 			)
@@ -9051,6 +8200,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 26.67 209.55 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43efd19c-f75e-4312-9485-6c951f79a799")
+		(property "Reference" "SW6"
+			(at 26.67 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 26.67 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+			(at 26.67 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 26.67 209.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "OS102011MS2QN1"
+			(at 26.67 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1fdf3168-3ef5-4134-bfbc-52bbad19bbf8")
+		)
+		(pin "1"
+			(uuid "82e849a2-7409-4f4d-9b4c-0588695fc28d")
+		)
+		(pin "3"
+			(uuid "22bc1498-ecfa-4e98-9583-c20907bd9c09")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "TMUX6136:TMUX6136PWR")
 		(at 278.13 31.75 0)
 		(unit 3)
@@ -9261,7 +8504,7 @@
 	)
 	(symbol
 		(lib_id "TMUX6136:TMUX6136PWR")
-		(at 252.73 62.23 0)
+		(at 256.54 62.23 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9272,7 +8515,7 @@
 		(fields_autoplaced yes)
 		(uuid "4613a60b-58a4-4dc8-93fb-c5788cd97b3d")
 		(property "Reference" "U9"
-			(at 240.03 53.34 0)
+			(at 243.84 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9282,7 +8525,7 @@
 			)
 		)
 		(property "Value" "TMUX6136PWR"
-			(at 252.73 71.12 0)
+			(at 256.54 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9292,7 +8535,7 @@
 			)
 		)
 		(property "Footprint" "Autobalanced_Photodetector:SOP65P640X120-16N_Clipped"
-			(at 252.73 62.23 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9304,7 +8547,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tmux6136.pdf"
-			(at 252.73 62.23 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9316,7 +8559,7 @@
 			)
 		)
 		(property "Description" "+/-16.5-V, low capacitance, low-leakage-current, precision, dual SPDT switch"
-			(at 252.73 62.23 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9327,7 +8570,7 @@
 			)
 		)
 		(property "Height" "1.2"
-			(at 252.73 62.23 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9339,7 +8582,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 252.73 62.23 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9351,7 +8594,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TMUX6136PWR"
-			(at 252.73 62.23 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9363,7 +8606,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TMUX6136PWR"
-			(at 252.73 62.23 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9375,7 +8618,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TMUX6136PWR?qs=0lSvoLzn4L%2FXuVQ2cKiHHw%3D%3D"
-			(at 252.73 62.23 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9387,7 +8630,7 @@
 			)
 		)
 		(property "Arrow Part Number" "TMUX6136PWR"
-			(at 252.73 62.23 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9399,7 +8642,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/tmux6136pwr/texas-instruments?utm_currency=USD&region=nac"
-			(at 252.73 62.23 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10283,7 +9526,7 @@
 				)
 			)
 		)
-		(property "Value" "7.5n"
+		(property "Value" "100n"
 			(at 264.16 87.122 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10575,6 +9818,86 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
 					(reference "R408")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 238.76 62.23 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b2bf81c-243f-4105-98de-186293e5b8a5")
+		(property "Reference" "R411"
+			(at 238.76 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 238.76 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Autobalanced_Photodetector:R_0603_1608Metric_Clipped_2"
+			(at 238.76 62.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 62.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37655108-4b7a-4147-ac4a-27e0cce1ada4")
+		)
+		(pin "2"
+			(uuid "263ec46c-b5a1-4764-963a-e4f9de07cab8")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "R411")
 					(unit 1)
 				)
 			)
@@ -12362,6 +11685,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 27.94 161.29 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9af5d888-5e09-4da6-9e0e-ec53114399f7")
+		(property "Reference" "SW5"
+			(at 27.94 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 27.94 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+			(at 27.94 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 27.94 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "OS102011MS2QN1"
+			(at 27.94 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d68e3e75-45c8-4748-8253-f138e412cc6f")
+		)
+		(pin "1"
+			(uuid "2460a24b-33ad-4e97-8bbe-13a0df736f4f")
+		)
+		(pin "3"
+			(uuid "840cea5f-b43b-4171-a6b2-33c4d81a8284")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LocalPower:GND")
 		(at 151.13 172.72 0)
 		(unit 1)
@@ -12794,211 +12211,6 @@
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
 					(reference "U8")
 					(unit 5)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Lorlin:CK1051")
-		(at 27.94 209.55 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "aaffa159-b04d-424b-9efd-dcc81382d7c7")
-		(property "Reference" "S1"
-			(at 27.94 200.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CK1051"
-			(at 27.94 218.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Lorlin:CK1051"
-			(at 27.94 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/0197f2b688f2d2329b56ed87f1a14802.pdf"
-			(at 27.94 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Rotary wafer switch,metric,BBM,3P 4way 150 mA@ 250V, 4 Way Rotary Switch, 250 V ac, 250 V dc"
-			(at 27.94 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 27.94 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Lorlin"
-			(at 27.94 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CK1051"
-			(at 27.94 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "105-CK1051"
-			(at 27.94 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Lorlin/CK1051?qs=Jslch3jnSjlf1Y7sk4aj8w%3D%3D"
-			(at 27.94 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 27.94 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 27.94 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "5"
-			(uuid "a7ac65b9-3881-4d6c-957c-31b9e45f3eb2")
-		)
-		(pin "6"
-			(uuid "9266c050-0c4c-48fd-a008-b3a067c25c44")
-		)
-		(pin "7"
-			(uuid "456f8d21-6209-4d00-8af3-20471c0d0975")
-		)
-		(pin "8"
-			(uuid "c422a477-194d-4d3f-bf7b-32a96ca9848f")
-		)
-		(pin "14"
-			(uuid "ce24721c-3706-4e3c-aa4a-b80a0d5700c9")
-		)
-		(pin "15"
-			(uuid "e349c362-ab58-4f62-86f3-4f7dec358bda")
-		)
-		(pin "9"
-			(uuid "3d7baf52-f557-45bb-ad50-187a53e59662")
-		)
-		(pin "10"
-			(uuid "e3f50e93-ae4b-4d07-b867-1b7bedef0c8d")
-		)
-		(pin "11"
-			(uuid "f8fec389-b695-42b5-b8ce-6307e8775b7b")
-		)
-		(pin "12"
-			(uuid "ce625fd6-2a44-4539-b121-96216342045d")
-		)
-		(pin "2"
-			(uuid "a512e6c4-6b83-4f08-b8ae-d48f6940d6a6")
-		)
-		(pin "4"
-			(uuid "aadf369d-5fc6-4e13-ab36-46692967255f")
-		)
-		(pin "13"
-			(uuid "5db85805-98fb-4216-bc35-c655ece7c362")
-		)
-		(pin "1"
-			(uuid "1c46046d-3fee-48a9-960b-1f4a7af3bd95")
-		)
-		(pin "3"
-			(uuid "2fec5ea7-c93b-47b3-b3e4-9c43035d974a")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "S1")
-					(unit 2)
 				)
 			)
 		)
@@ -13555,211 +12767,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Lorlin:CK1051")
-		(at 280.67 153.67 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bb1a71d6-51f7-4556-8301-eca411267fbb")
-		(property "Reference" "S1"
-			(at 280.67 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CK1051"
-			(at 280.67 162.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Lorlin:CK1051"
-			(at 280.67 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/0197f2b688f2d2329b56ed87f1a14802.pdf"
-			(at 280.67 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Rotary wafer switch,metric,BBM,3P 4way 150 mA@ 250V, 4 Way Rotary Switch, 250 V ac, 250 V dc"
-			(at 280.67 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 280.67 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Lorlin"
-			(at 280.67 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CK1051"
-			(at 280.67 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "105-CK1051"
-			(at 280.67 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Lorlin/CK1051?qs=Jslch3jnSjlf1Y7sk4aj8w%3D%3D"
-			(at 280.67 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 280.67 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 280.67 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "9"
-			(uuid "1580cc30-f2a4-4965-bdaa-fa21f1ddeef4")
-		)
-		(pin "10"
-			(uuid "1137469b-7cc6-4079-834f-aab7ad7c7164")
-		)
-		(pin "11"
-			(uuid "cb9be8f2-dd26-4d39-a3bc-4aee64d97b35")
-		)
-		(pin "12"
-			(uuid "2e51e49b-e998-4bfc-9488-5d1540a29058")
-		)
-		(pin "15"
-			(uuid "1dbd2e3e-d706-40b2-bd9b-fea49b33d2c7")
-		)
-		(pin "1"
-			(uuid "ae5f2c47-e2db-400d-98c8-b5650017ad36")
-		)
-		(pin "2"
-			(uuid "d9bb6dd3-4bd3-4d21-8d28-9a5becba6b32")
-		)
-		(pin "3"
-			(uuid "11d1cb25-76d3-4585-b2f1-efd1d6a2bf27")
-		)
-		(pin "4"
-			(uuid "ed29de56-23a2-4dd7-937b-7361c6bdef4a")
-		)
-		(pin "13"
-			(uuid "4d76c7b8-a986-4215-ae17-9bec701d8e47")
-		)
-		(pin "5"
-			(uuid "b4af4090-21ca-4cd7-95df-f9c67354a860")
-		)
-		(pin "6"
-			(uuid "eeb83775-6610-418c-a614-2afc316cbbee")
-		)
-		(pin "7"
-			(uuid "24d3797f-8721-4857-99e3-aabb96c1ae84")
-		)
-		(pin "8"
-			(uuid "2e00a3d1-e7bf-4165-83a7-766d6167cb3a")
-		)
-		(pin "14"
-			(uuid "b1cb2ab2-8578-42d9-a4cc-ed73a1360f61")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "S1")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "LocalPower:GND")
 		(at 132.08 119.38 0)
 		(unit 1)
@@ -13996,86 +13003,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 264.16 73.66 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c51872c9-7e83-46fe-8f21-8f576e62b401")
-		(property "Reference" "C403"
-			(at 264.16 70.358 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "470p"
-			(at 264.16 76.962 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 264.16 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 264.16 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e7991cd9-f13d-4549-ba3c-a61a2e631d5b")
-		)
-		(pin "2"
-			(uuid "1b3c1092-3d5f-4294-be3a-dccf4f484d0b")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "C403")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Coto:9012-12-10")
 		(at 78.74 163.83 0)
 		(unit 1)
@@ -14226,7 +13153,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 222.25 101.6 90)
+		(at 229.87 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14236,7 +13163,7 @@
 		(dnp no)
 		(uuid "cb4f942e-4155-4b86-a0a9-1be31ed0e060")
 		(property "Reference" "R402"
-			(at 222.25 99.06 90)
+			(at 229.87 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14245,8 +13172,8 @@
 				)
 			)
 		)
-		(property "Value" "100k"
-			(at 222.25 104.14 90)
+		(property "Value" "2k"
+			(at 229.87 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14256,7 +13183,7 @@
 			)
 		)
 		(property "Footprint" "Autobalanced_Photodetector:R_0603_1608Metric_Clipped_2"
-			(at 222.25 101.6 90)
+			(at 229.87 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14268,7 +13195,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 101.6 90)
+			(at 229.87 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14280,7 +13207,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 101.6 90)
+			(at 229.87 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14533,6 +13460,194 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
 					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 218.44 101.6 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d9ec652c-c4d8-409c-a321-b38bf1c3006b")
+		(property "Reference" "SW3"
+			(at 218.44 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 218.44 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+			(at 218.44 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "OS102011MS2QN1"
+			(at 218.44 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b6f210bb-a516-4b2f-a9cc-60f344228e45")
+		)
+		(pin "1"
+			(uuid "f63a06f6-85e8-49da-8daf-312f82654c14")
+		)
+		(pin "3"
+			(uuid "9c72d7a0-6804-4b0a-94af-5896ba862a20")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 279.4 153.67 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "da79063f-f72f-4ea2-b355-eb8cf753de3f")
+		(property "Reference" "SW7"
+			(at 279.4 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 279.4 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+			(at 279.4 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 279.4 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "OS102011MS2QN1"
+			(at 279.4 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d9dab5f0-8c08-4cc9-8c16-8b9535166a19")
+		)
+		(pin "1"
+			(uuid "d99b5d58-8554-46a5-bc32-e3f5d5fff592")
+		)
+		(pin "3"
+			(uuid "b425b71c-46a9-435b-bdda-17e7925b6c66")
+		)
+		(instances
+			(project "Autobalanced_Photodetector"
+				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
+					(reference "SW7")
 					(unit 1)
 				)
 			)
@@ -15152,211 +14267,6 @@
 			(project "Autobalanced_Photodetector"
 				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
 					(reference "#PWR9814")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Lorlin:CK1051")
-		(at 29.21 161.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f961607a-40c0-4375-a7d3-7f438591052b")
-		(property "Reference" "S1"
-			(at 29.21 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CK1051"
-			(at 29.21 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Lorlin:CK1051"
-			(at 29.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/0197f2b688f2d2329b56ed87f1a14802.pdf"
-			(at 29.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Rotary wafer switch,metric,BBM,3P 4way 150 mA@ 250V, 4 Way Rotary Switch, 250 V ac, 250 V dc"
-			(at 29.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 29.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Lorlin"
-			(at 29.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CK1051"
-			(at 29.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "105-CK1051"
-			(at 29.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Lorlin/CK1051?qs=Jslch3jnSjlf1Y7sk4aj8w%3D%3D"
-			(at 29.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 29.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 29.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "528c763b-03f9-432c-9c06-4fa912f0fd4a")
-		)
-		(pin "2"
-			(uuid "c2ecb50c-bc53-4e7a-a354-d7ab2a1fe331")
-		)
-		(pin "3"
-			(uuid "18d83ff1-5a7e-47c0-b96a-f13378de5458")
-		)
-		(pin "4"
-			(uuid "ba6fdd1f-8f3e-4772-ade6-e18678ac735c")
-		)
-		(pin "13"
-			(uuid "05eff6ec-d90f-4237-8791-cb777a213f85")
-		)
-		(pin "6"
-			(uuid "ee446bc6-2690-4d86-b00d-67a45bbeece9")
-		)
-		(pin "7"
-			(uuid "959731c0-be5b-449a-9c2e-4b0df1cb4ba6")
-		)
-		(pin "15"
-			(uuid "f4fcd756-14eb-4874-9cef-5ed11f081ea5")
-		)
-		(pin "9"
-			(uuid "2c47167c-dbf0-4591-b31f-9e049738e723")
-		)
-		(pin "10"
-			(uuid "3b71b42b-cd66-452e-81d9-3594182b3ca0")
-		)
-		(pin "11"
-			(uuid "29df4745-3545-4212-b8af-9e403accc490")
-		)
-		(pin "12"
-			(uuid "a15f9d94-ea9f-4bc4-8f74-eaf0686a18c5")
-		)
-		(pin "8"
-			(uuid "3d9c24b0-cf88-4aaf-a485-5686d8e9bb7a")
-		)
-		(pin "14"
-			(uuid "af0235c9-7827-490e-b8a4-6fd5f94b955f")
-		)
-		(pin "5"
-			(uuid "2d773135-5a53-402c-9617-5092d7b46d5d")
-		)
-		(instances
-			(project "Autobalanced_Photodetector"
-				(path "/2d6b7b74-30a5-4a1f-b76b-2ac96e8a37e9/11221223-a2ef-45cb-8295-3887b73a0bd3"
-					(reference "S1")
 					(unit 1)
 				)
 			)
