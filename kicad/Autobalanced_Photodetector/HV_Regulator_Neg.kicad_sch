@@ -4481,7 +4481,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3u"
+		(property "Value" "2.2u"
 			(at 218.44 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4492,7 +4492,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Autobalanced_Photodetector:C_Rect_L29.0mm_W12.2mm_P27.50mm_MKT_Clipped_2"
+		(property "Footprint" "Autobalanced_Photodetector:C_Rect_L13.0mm_W9.5mm_P10.00mm_TDK_B32701P"
 			(at 215.5952 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4503,7 +4503,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/film/mkp_mfp/data_sheet/20/20/ds/mkp_b32701p_b32703p.pdf"
 			(at 214.63 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4524,7 +4524,7 @@
 				)
 			)
 		)
-		(property "MPN" "C4AQJBU4330M1WJ"
+		(property "MPN" "B32701P4225K000"
 			(at 214.63 63.5 0)
 			(hide yes)
 			(show_name no)
